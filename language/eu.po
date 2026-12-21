@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-01 11:31-0400\n"
+"POT-Creation-Date: 2026-12-21 15:20-0500\n"
 "PO-Revision-Date: 2020-02-03 14:36+0000\n"
 "Last-Translator: Iametza Interaktiboa, 2022\n"
 "Language-Team: Basque (https://app.transifex.com/omeka/teams/14184/eu/)\n"
@@ -21,12 +21,12 @@ msgstr ""
 "Language: eu\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/Api/Representation/DatascribeRecordRepresentation.php:154
+#: src/Api/Representation/DatascribeRecordRepresentation.php:161
 #, php-format
 msgid "Record #%s: %s"
 msgstr "#%s erregistroa: %s"
 
-#: src/Api/Representation/DatascribeRecordRepresentation.php:159
+#: src/Api/Representation/DatascribeRecordRepresentation.php:166
 #, php-format
 msgid "Record #%s"
 msgstr "#%s erregistroa"
@@ -153,6 +153,11 @@ msgstr "Arakatu elementuak"
 #: view/datascribe/admin/item/browse.phtml:11
 msgid "Edit dataset"
 msgstr "Editatu datu multzoa"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:54
+#: view/datascribe/admin/item/browse.phtml:13
+msgid "More actions"
+msgstr ""
 
 #: view/datascribe/admin/dataset-record/browse.phtml:56
 #: view/datascribe/admin/dataset/form-sidebars.phtml:3
@@ -1639,19 +1644,19 @@ msgstr ""
 msgid "You may import fields that were exported from another form."
 msgstr ""
 
-#: src/Form/DatasetForm.php:267
+#: src/Form/DatasetForm.php:268
 msgid "Field name"
 msgstr "Eremu izena"
 
-#: src/Form/DatasetForm.php:276
+#: src/Form/DatasetForm.php:277
 msgid "Field description"
 msgstr "Eremu azalpena"
 
-#: src/Form/DatasetForm.php:285
+#: src/Form/DatasetForm.php:286
 msgid "Field is primary"
 msgstr "Eremu nagusia da"
 
-#: src/Form/DatasetForm.php:294
+#: src/Form/DatasetForm.php:295
 msgid "Field is required"
 msgstr "Eremua beharrezkoa da"
 

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-01 11:31-0400\n"
+"POT-Creation-Date: 2026-12-21 15:20-0500\n"
 "PO-Revision-Date: 2020-02-03 14:36+0000\n"
 "Last-Translator: Josip Ilic <josip.ilic@ericsson.com>, 2021\n"
 "Language-Team: Croatian (https://app.transifex.com/omeka/teams/14184/hr/)\n"
@@ -22,12 +22,12 @@ msgstr ""
 "Language: hr\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 
-#: src/Api/Representation/DatascribeRecordRepresentation.php:154
+#: src/Api/Representation/DatascribeRecordRepresentation.php:161
 #, php-format
 msgid "Record #%s: %s"
 msgstr "Zapis #%s: %s"
 
-#: src/Api/Representation/DatascribeRecordRepresentation.php:159
+#: src/Api/Representation/DatascribeRecordRepresentation.php:166
 #, php-format
 msgid "Record #%s"
 msgstr "Zapis #%s"
@@ -154,6 +154,11 @@ msgstr "Pretraži predmete"
 #: view/datascribe/admin/item/browse.phtml:11
 msgid "Edit dataset"
 msgstr "Uredi skup podataka"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:54
+#: view/datascribe/admin/item/browse.phtml:13
+msgid "More actions"
+msgstr ""
 
 #: view/datascribe/admin/dataset-record/browse.phtml:56
 #: view/datascribe/admin/dataset/form-sidebars.phtml:3
@@ -1746,19 +1751,19 @@ msgstr ""
 msgid "You may import fields that were exported from another form."
 msgstr ""
 
-#: src/Form/DatasetForm.php:267
+#: src/Form/DatasetForm.php:268
 msgid "Field name"
 msgstr "Ime polja"
 
-#: src/Form/DatasetForm.php:276
+#: src/Form/DatasetForm.php:277
 msgid "Field description"
 msgstr "Opis polja"
 
-#: src/Form/DatasetForm.php:285
+#: src/Form/DatasetForm.php:286
 msgid "Field is primary"
 msgstr "Polje je primarno"
 
-#: src/Form/DatasetForm.php:294
+#: src/Form/DatasetForm.php:295
 msgid "Field is required"
 msgstr "Polje je potrebno"
 

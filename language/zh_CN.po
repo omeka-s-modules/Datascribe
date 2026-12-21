@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-01 11:31-0400\n"
+"POT-Creation-Date: 2026-12-21 15:20-0500\n"
 "PO-Revision-Date: 2020-02-03 14:36+0000\n"
 "Last-Translator: Hong Zhang <zhangh@unlv.nevada.edu>, 2021\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/omeka/teams/14184/zh_CN/)\n"
@@ -21,12 +21,12 @@ msgstr ""
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: src/Api/Representation/DatascribeRecordRepresentation.php:154
+#: src/Api/Representation/DatascribeRecordRepresentation.php:161
 #, php-format
 msgid "Record #%s: %s"
 msgstr "记录 #%s：%s"
 
-#: src/Api/Representation/DatascribeRecordRepresentation.php:159
+#: src/Api/Representation/DatascribeRecordRepresentation.php:166
 #, php-format
 msgid "Record #%s"
 msgstr "记录 #%s"
@@ -153,6 +153,11 @@ msgstr "浏览条目"
 #: view/datascribe/admin/item/browse.phtml:11
 msgid "Edit dataset"
 msgstr "编辑数据集"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:54
+#: view/datascribe/admin/item/browse.phtml:13
+msgid "More actions"
+msgstr ""
 
 #: view/datascribe/admin/dataset-record/browse.phtml:56
 #: view/datascribe/admin/dataset/form-sidebars.phtml:3
@@ -1608,19 +1613,19 @@ msgstr ""
 msgid "You may import fields that were exported from another form."
 msgstr ""
 
-#: src/Form/DatasetForm.php:267
+#: src/Form/DatasetForm.php:268
 msgid "Field name"
 msgstr "表单域名称"
 
-#: src/Form/DatasetForm.php:276
+#: src/Form/DatasetForm.php:277
 msgid "Field description"
 msgstr "表单域描述"
 
-#: src/Form/DatasetForm.php:285
+#: src/Form/DatasetForm.php:286
 msgid "Field is primary"
 msgstr ""
 
-#: src/Form/DatasetForm.php:294
+#: src/Form/DatasetForm.php:295
 msgid "Field is required"
 msgstr "表单域是必填的"
 

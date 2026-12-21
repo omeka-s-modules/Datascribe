@@ -1,0 +1,1814 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Martin Slavík <martin.d.slavik@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 15:20-0500\n"
+"PO-Revision-Date: 2020-02-03 14:36+0000\n"
+"Last-Translator: Martin Slavík <martin.d.slavik@gmail.com>, 2026\n"
+"Language-Team: Czech (https://app.transifex.com/omeka/teams/14184/cs/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
+
+#: src/Api/Representation/DatascribeRecordRepresentation.php:161
+#, php-format
+msgid "Record #%s: %s"
+msgstr "Záznam č. %s: %s"
+
+#: src/Api/Representation/DatascribeRecordRepresentation.php:166
+#, php-format
+msgid "Record #%s"
+msgstr "Záznam č. %s"
+
+#: src/Controller/Admin/DatasetController.php:188
+msgid "See this job for sync progress."
+msgstr "Průběh synchronizace můžete sledovat v této úloze."
+
+#: src/Controller/Admin/DatasetController.php:212
+msgid "See this job for validate progress."
+msgstr "Průběh ověřování můžete sledovat v této úloze."
+
+#: src/Controller/Admin/DatasetController.php:236
+msgid "See this job for export progress."
+msgstr "Průběh exportu můžete sledovat v této úloze."
+
+#: src/Controller/Admin/ItemController.php:42
+msgid "Set an item set here."
+msgstr "Zde nastavte sadu položek."
+
+#: src/Controller/Admin/RecordController.php:57
+msgid "View my new items."
+msgstr "Zobrazit moje nové položky."
+
+#: src/Controller/Admin/RecordController.php:59
+msgid "View all unlocked and new items."
+msgstr "Zobrazit všechny odemčené a nové položky."
+
+#: src/Controller/Admin/RecordController.php:69
+msgid "View all items that need review."
+msgstr "Zobrazit všechny položky vyžadující kontrolu."
+
+#: src/Form/DatasetForm.php:200
+msgid "New field"
+msgstr "Nové pole"
+
+#: view/datascribe/admin/dataset-record/batch-edit-all.phtml:6
+#: view/datascribe/admin/dataset-record/batch-edit.phtml:6
+#: view/datascribe/admin/dataset-record/browse.phtml:47
+#: view/datascribe/admin/dataset-record/search.phtml:7
+#: view/datascribe/admin/dataset/edit.phtml:9
+#: view/datascribe/admin/item/batch-edit-all.phtml:5
+#: view/datascribe/admin/item/batch-edit.phtml:5
+#: view/datascribe/admin/item/browse.phtml:6
+#: view/datascribe/admin/item/search.phtml:8
+msgid "DataScribe: Dataset"
+msgstr "DataScribe: Datová sada"
+
+#: view/datascribe/admin/dataset-record/batch-edit-all.phtml:6
+#: view/datascribe/admin/record/batch-edit-all.phtml:6
+msgid "Batch edit all records"
+msgstr "Hromadná úprava všech záznamů"
+
+#: view/datascribe/admin/dataset-record/batch-edit-all.phtml:23
+#: view/datascribe/admin/dataset-record/batch-edit.phtml:25
+#: view/datascribe/admin/record/batch-edit-all.phtml:23
+#: view/datascribe/admin/record/batch-edit.phtml:25
+msgid "Affected records"
+msgstr "Dotčené záznamy"
+
+#: view/datascribe/admin/dataset-record/batch-edit-all.phtml:24
+#: view/datascribe/admin/record/batch-edit-all.phtml:24
+#, php-format
+msgid "You are editing %s records"
+msgstr "Upravujete záznamy (celkem %s)"
+
+#: view/datascribe/admin/dataset-record/batch-edit.phtml:6
+#: view/datascribe/admin/record/batch-edit.phtml:6
+msgid "Batch edit records"
+msgstr "Hromadná úprava záznamů"
+
+#: view/datascribe/admin/dataset-record/batch-edit.phtml:26
+#: view/datascribe/admin/record/batch-edit.phtml:26
+#, php-format
+msgid "You are editing the following %s records"
+msgstr "Upravujete následující záznamy (celkem %s)"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:9
+#: view/datascribe/admin/record/browse.phtml:9
+msgid "Records that need review"
+msgstr "Záznamy vyžadující kontrolu"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:13
+#: view/datascribe/admin/record/browse.phtml:13
+msgid "Records that need work"
+msgstr "Záznamy vyžadující dopracování"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:17
+#: view/datascribe/admin/record/browse.phtml:17
+msgid "Records with values marked as invalid"
+msgstr "Záznamy s hodnotami označenými jako neplatné"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:27
+#: view/datascribe/admin/item/browse.phtml:30
+#: view/datascribe/admin/item/browse.phtml:143
+#: view/datascribe/admin/item/show-details.phtml:3
+msgid "Item #"
+msgstr "Položka č."
+
+#: view/datascribe/admin/dataset-record/browse.phtml:31
+#: view/datascribe/admin/dataset-record/browse.phtml:107
+#: view/datascribe/admin/record/browse.phtml:27
+#: view/datascribe/admin/record/browse.phtml:87
+#: view/datascribe/admin/record/previous-next-records.phtml:10
+#: view/datascribe/admin/record/show-details.phtml:3
+msgid "Record #"
+msgstr "Záznam č."
+
+#: view/datascribe/admin/dataset-record/browse.phtml:35
+#: view/datascribe/admin/record/browse.phtml:31
+msgid "Record created"
+msgstr "Záznam vytvořen"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:47
+#: view/datascribe/admin/record/browse.phtml:43
+msgid "Records"
+msgstr "Záznamy"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:50
+msgid "Browse items"
+msgstr "Procházet položky"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:52
+#: view/datascribe/admin/item/browse.phtml:11
+msgid "Edit dataset"
+msgstr "Upravit datovou sadu"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:54
+#: view/datascribe/admin/item/browse.phtml:13
+msgid "More actions"
+msgstr ""
+
+#: view/datascribe/admin/dataset-record/browse.phtml:56
+#: view/datascribe/admin/dataset/form-sidebars.phtml:3
+#: view/datascribe/admin/item/browse.phtml:15
+msgid "Sync dataset"
+msgstr "Synchronizovat datovou sadu"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:57
+#: view/datascribe/admin/dataset/form-sidebars.phtml:14
+#: view/datascribe/admin/item/browse.phtml:16
+msgid "Validate dataset"
+msgstr "Ověřit datovou sadu"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:58
+#: view/datascribe/admin/dataset/form-sidebars.phtml:21
+#: view/datascribe/admin/item/browse.phtml:17
+msgid "Export dataset"
+msgstr "Exportovat datovou sadu"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:59
+#: view/datascribe/admin/dataset/form-sidebars.phtml:28
+#: view/datascribe/admin/item/browse.phtml:18
+msgid "Move dataset"
+msgstr "Přesunout datovou sadu"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:131
+#: view/datascribe/admin/record/browse.phtml:113
+msgid "Select records"
+msgstr "Vybrat záznamy"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:136
+#: view/datascribe/admin/item/browse.phtml:159
+#: view/datascribe/admin/record/browse.phtml:118
+msgid "Has invalid values"
+msgstr "Obsahuje neplatné hodnoty"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:137
+#: view/datascribe/admin/record/browse.phtml:119
+#: view/datascribe/admin/record/form.phtml:128
+#: view/datascribe/admin/record/show-details.phtml:47
+msgid "Needs review"
+msgstr "Vyžaduje kontrolu"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:138
+#: view/datascribe/admin/record/browse.phtml:120
+#: view/datascribe/admin/record/form.phtml:134
+#: view/datascribe/admin/record/show-details.phtml:51
+msgid "Needs work"
+msgstr "Vyžaduje dopracování"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:142
+msgid "View record"
+msgstr "Zobrazit záznam"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:164
+#: view/datascribe/admin/dataset-record/browse.phtml:176
+#: view/datascribe/admin/record/browse.phtml:148
+#: view/datascribe/admin/record/browse.phtml:160
+#: view/datascribe/admin/record/previous-next-records.phtml:28
+#: view/datascribe/admin/record/previous-next-records.phtml:40
+#: view/datascribe/admin/record/show-details.phtml:16
+#: view/datascribe/admin/record/show.phtml:15
+#: view/datascribe/admin/record/show.phtml:26
+msgid "unknown"
+msgstr "neznámé"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:166
+#: view/datascribe/admin/dataset-record/browse.phtml:173
+#: view/datascribe/admin/record/browse.phtml:150
+#: view/datascribe/admin/record/browse.phtml:157
+#: view/datascribe/admin/record/previous-next-records.phtml:30
+#: view/datascribe/admin/record/previous-next-records.phtml:37
+#: view/datascribe/admin/record/show-details.phtml:13
+#: view/datascribe/admin/record/show.phtml:17
+#: view/datascribe/admin/record/show.phtml:23
+msgid "invalid"
+msgstr "neplatné"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:168
+#: view/datascribe/admin/dataset-record/browse.phtml:175
+#: view/datascribe/admin/record/browse.phtml:152
+#: view/datascribe/admin/record/browse.phtml:159
+#: view/datascribe/admin/record/previous-next-records.phtml:32
+#: view/datascribe/admin/record/previous-next-records.phtml:39
+#: view/datascribe/admin/record/show-details.phtml:15
+#: view/datascribe/admin/record/show.phtml:19
+#: view/datascribe/admin/record/show.phtml:25
+msgid "null"
+msgstr "null"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:174
+#: view/datascribe/admin/record/browse.phtml:158
+#: view/datascribe/admin/record/previous-next-records.phtml:38
+#: view/datascribe/admin/record/show-details.phtml:14
+#: view/datascribe/admin/record/show.phtml:24
+msgid "empty"
+msgstr "prázdné"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:194
+#: view/datascribe/admin/record/browse.phtml:178
+msgid "No records found."
+msgstr "Nebyly nalezeny žádné záznamy."
+
+#: view/datascribe/admin/dataset-record/search.phtml:7
+msgid "Record search"
+msgstr "Vyhledávání záznamů"
+
+#: view/datascribe/admin/dataset/add.phtml:8
+#: view/datascribe/admin/dataset/browse.phtml:5
+#: view/datascribe/admin/project/edit.phtml:7
+msgid "DataScribe: Project"
+msgstr "DataScribe: Projekt"
+
+#: view/datascribe/admin/dataset/add.phtml:8
+msgid "New dataset"
+msgstr "Nová datová sada"
+
+#: view/datascribe/admin/dataset/browse.phtml:5
+msgid "Datasets"
+msgstr "Datové sady"
+
+#: view/datascribe/admin/dataset/browse.phtml:9
+msgid "Edit project"
+msgstr "Upravit projekt"
+
+#: view/datascribe/admin/dataset/browse.phtml:10
+msgid "Add new dataset"
+msgstr "Přidat novou datovou sadu"
+
+#: view/datascribe/admin/dataset/browse.phtml:20
+#: view/datascribe/admin/project/browse.phtml:21
+msgid "Date created"
+msgstr "Datum vytvoření"
+
+#: view/datascribe/admin/dataset/browse.phtml:36
+#: view/datascribe/admin/index/index.phtml:147
+#: view/datascribe/admin/project/browse.phtml:37
+#: view/datascribe/admin/record/browse.phtml:90
+msgid "Created by"
+msgstr "Vytvořil(a)"
+
+#: view/datascribe/admin/dataset/browse.phtml:83
+#, php-format
+msgid "No datasets found for this project. %s"
+msgstr "Pro tento projekt nebyly nalezeny žádné datové sady. %s"
+
+#: view/datascribe/admin/dataset/browse.phtml:84
+msgid "Add a new dataset."
+msgstr "Přidejte novou datovou sadu."
+
+#: view/datascribe/admin/dataset/browse.phtml:87
+msgid "No datasets found for this project."
+msgstr "Pro tento projekt nebyly nalezeny žádné datové sady."
+
+#: view/datascribe/admin/dataset/edit.phtml:32
+#: view/datascribe/admin/record/form.phtml:52
+msgid "Save and&hellip;"
+msgstr "Uložit a&hellip;"
+
+#: view/datascribe/admin/dataset/edit.phtml:34
+msgid "Return to dataset items"
+msgstr "Vrátit se na položky datové sady"
+
+#: view/datascribe/admin/dataset/edit.phtml:35
+msgid "Continue editing dataset"
+msgstr "Pokračovat v úpravách datové sady"
+
+#: view/datascribe/admin/dataset/edit.phtml:42
+msgid "Form Builder"
+msgstr "Tvůrce formulářů"
+
+#: view/datascribe/admin/dataset/edit.phtml:58
+#: view/datascribe/admin/record/form.phtml:104
+msgid "Back to top"
+msgstr "Zpět nahoru"
+
+#: view/datascribe/admin/dataset/edit.phtml:62
+msgid "Add a field to the form"
+msgstr "Přidat pole do formuláře"
+
+#: view/datascribe/admin/dataset/edit.phtml:64
+#: view/datascribe/admin/record/form.phtml:123
+#, php-format
+msgid "Last saved: %s on %s"
+msgstr "Naposledy uloženo: %s dne %s"
+
+#: view/datascribe/admin/dataset/form-builder-buttons.phtml:1
+msgid "Drag to change order"
+msgstr "Přetáhněte pro změnu pořadí"
+
+#: view/datascribe/admin/dataset/form-builder-buttons.phtml:3
+msgid "Move Up"
+msgstr "Posunout nahoru"
+
+#: view/datascribe/admin/dataset/form-builder-buttons.phtml:4
+msgid "Move Down"
+msgstr "Posunout dolů"
+
+#: view/datascribe/admin/dataset/form-builder-buttons.phtml:6
+msgid "Undo"
+msgstr "Vrátit zpět"
+
+#: view/datascribe/admin/dataset/form-builder-flags.phtml:2
+msgid "Primary field"
+msgstr "Hlavní pole"
+
+#: view/datascribe/admin/dataset/form-sidebars.phtml:5
+msgid "This dataset has no item set. Set an item set to enable syncing."
+msgstr ""
+"Tato datová sada nemá přiřazenou sadu položek. Pro povolení synchronizace "
+"nastavte sadu položek."
+
+#: view/datascribe/admin/dataset/form-sidebars.phtml:7
+msgid ""
+"Synchronize this dataset with the configured item set. Once synchronized, "
+"this dataset will contain every item in the item set. You should synchronize"
+" periodically, any time items are added or removed from the item set."
+msgstr ""
+"Synchronizovat tuto datovou sadu s nastavenou sadou položek. Po "
+"synchronizaci bude datová sada obsahovat všechny položky ze sady položek. "
+"Synchronizaci provádějte pravidelně, kdykoli jsou položky do sady přidány "
+"nebo z ní odebrány."
+
+#: view/datascribe/admin/dataset/form-sidebars.phtml:8
+msgid ""
+"Warning: items that have been removed from the configured item set since the"
+" last sync will be deleted from this dataset."
+msgstr ""
+"Upozornění: položky, které byly od poslední synchronizace odebrány z "
+"nastavené sady položek, budou z této datové sady smazány."
+
+#: view/datascribe/admin/dataset/form-sidebars.phtml:15
+msgid ""
+"Validate this dataset against the rules currently set in the form builder. "
+"Once validated, invalid values will be marked as invalid. You should "
+"validate periodically, after fields are added to the form, after field "
+"validation rules change, and before exporting the dataset."
+msgstr ""
+"Ověřit tuto datovou sadu podle pravidel aktuálně nastavených v tvůrci "
+"formulářů. Po ověření budou chybné hodnoty označeny jako neplatné. Ověření "
+"provádějte pravidelně, po přidání polí do formuláře, po změně pravidel "
+"ověření polí a před exportem datové sady."
+
+#: view/datascribe/admin/dataset/form-sidebars.phtml:22
+msgid ""
+"Export this dataset to a CSV file. Note that the file will only include "
+"records from approved items, and that invalid values will be null. This will"
+" overwrite an existing export file."
+msgstr ""
+"Exportovat tuto datovou sadu do souboru CSV. Soubor bude obsahovat pouze "
+"záznamy ze schválených položek a neplatné hodnoty budou null. Tímto se "
+"přepíše stávající exportovaný soubor."
+
+#: view/datascribe/admin/dataset/form-sidebars.phtml:29
+msgid "Move this dataset to another project."
+msgstr "Přesunout tuto datovou sadu do jiného projektu."
+
+#: view/datascribe/admin/dataset/show-details.phtml:1
+msgid "Dataset metadata"
+msgstr "Metadata datové sady"
+
+#: view/datascribe/admin/dataset/show-details.phtml:13
+#: view/datascribe/admin/project/show-details.phtml:9
+msgid "[No description]"
+msgstr "[Bez popisu]"
+
+#: view/datascribe/admin/dataset/show-details.phtml:25
+msgid "Not set"
+msgstr "Nenastaveno"
+
+#: view/datascribe/admin/dataset/show-details.phtml:35
+#: view/datascribe/admin/project/show-details.phtml:19
+#: view/datascribe/admin/record/show-details.phtml:24
+#, php-format
+msgid "%s by %s"
+msgstr "%s (uživatel: %s)"
+
+#: view/datascribe/admin/dataset/show-details.phtml:41
+#: view/datascribe/admin/project/show-details.phtml:25
+#: view/datascribe/admin/record/show-details.phtml:30
+msgid "Last modified"
+msgstr "Naposledy upraveno"
+
+#: view/datascribe/admin/dataset/show-details.phtml:54
+#: view/datascribe/admin/project/show-details.phtml:38
+#: view/datascribe/admin/record/show-details.phtml:43
+msgid "[Not modified]"
+msgstr "[Neupraveno]"
+
+#: view/datascribe/admin/dataset/show-details.phtml:58
+msgid "Last synced"
+msgstr "Naposledy synchronizováno"
+
+#: view/datascribe/admin/dataset/show-details.phtml:71
+msgid "[Not synced]"
+msgstr "[Nesynchronizováno]"
+
+#: view/datascribe/admin/dataset/show-details.phtml:75
+msgid "Last validated"
+msgstr "Naposledy ověřeno"
+
+#: view/datascribe/admin/dataset/show-details.phtml:88
+msgid "[Not validated]"
+msgstr "[Neověřeno]"
+
+#: view/datascribe/admin/dataset/show-details.phtml:92
+msgid "Last exported"
+msgstr "Naposledy exportováno"
+
+#: view/datascribe/admin/dataset/show-details.phtml:105
+msgid "[Not exported]"
+msgstr "[Neexportováno]"
+
+#: view/datascribe/admin/dataset/show-details.phtml:109
+msgid "Export form"
+msgstr "Exportovat formulář"
+
+#: view/datascribe/admin/dataset/show-details.phtml:111
+msgid "Click to export form (JSON)"
+msgstr "Kliknutím exportujete formulář (JSON)"
+
+#: view/datascribe/admin/dataset/show-details.phtml:115
+msgid "Download dataset"
+msgstr "Stáhnout datovou sadu"
+
+#: view/datascribe/admin/dataset/show-details.phtml:118
+msgid "Click to download dataset (CSV)"
+msgstr "Kliknutím stáhnete datovou sadu (CSV)"
+
+#: view/datascribe/admin/dataset/show-details.phtml:120
+msgid "[No download available]"
+msgstr "[Žádný soubor ke stažení]"
+
+#: view/datascribe/admin/index/index.phtml:5
+msgid "Dashboard"
+msgstr "Přehled"
+
+#: view/datascribe/admin/index/index.phtml:5
+#: view/datascribe/admin/project/add.phtml:7
+#: view/datascribe/admin/project/browse.phtml:5
+msgid "DataScribe"
+msgstr "DataScribe"
+
+#: view/datascribe/admin/index/index.phtml:8
+msgid "Browse projects"
+msgstr "Procházet projekty"
+
+#: view/datascribe/admin/index/index.phtml:10
+#: view/datascribe/admin/project/browse.phtml:10
+msgid "Add new project"
+msgstr "Přidat nový projekt"
+
+#: view/datascribe/admin/index/index.phtml:14
+msgid "Welcome to DataScribe."
+msgstr "Vítejte v modulu DataScribe."
+
+#: view/datascribe/admin/index/index.phtml:17
+msgid "My projects"
+msgstr "Moje projekty"
+
+#: view/datascribe/admin/index/index.phtml:27
+msgid "Unlocked items"
+msgstr "Odemčené položky"
+
+#: view/datascribe/admin/index/index.phtml:30
+#: view/datascribe/admin/index/index.phtml:55
+msgid "New"
+msgstr "Nové"
+
+#: view/datascribe/admin/index/index.phtml:41
+#: view/datascribe/admin/index/index.phtml:66
+msgid "In progress"
+msgstr "Rozpracováno"
+
+#: view/datascribe/admin/index/index.phtml:52
+#: view/datascribe/admin/item/browse.phtml:79
+msgid "My items (locked to me)"
+msgstr "Moje položky (uzamčené pro mě)"
+
+#: view/datascribe/admin/index/index.phtml:77
+msgid "Not approved"
+msgstr "Neschváleno"
+
+#: view/datascribe/admin/index/index.phtml:89
+msgid "Items needing review"
+msgstr "Položky vyžadující kontrolu"
+
+#: view/datascribe/admin/index/index.phtml:103
+msgid "Needs my re-review"
+msgstr "Vyžaduje moji opětovnou kontrolu"
+
+#: view/datascribe/admin/index/index.phtml:114
+msgid "Records needing review"
+msgstr "Záznamy vyžadující kontrolu"
+
+#: view/datascribe/admin/index/index.phtml:136
+msgid "You do not own or belong to any projects."
+msgstr "Nevlastníte žádné projekty ani nejste členem žádného projektu."
+
+#: view/datascribe/admin/index/index.phtml:142
+msgid "All projects"
+msgstr "Všechny projekty"
+
+#: view/datascribe/admin/index/index.phtml:167
+#: view/datascribe/admin/project/browse.phtml:92
+msgid "No projects found."
+msgstr "Nebyly nalezeny žádné projekty."
+
+#: view/datascribe/admin/item/batch-edit-all.phtml:5
+msgid "Batch edit all items"
+msgstr "Hromadná úprava všech položek"
+
+#: view/datascribe/admin/item/batch-edit-all.phtml:23
+#, php-format
+msgid "You are editing %s items"
+msgstr "Upravujete položky (celkem %s)"
+
+#: view/datascribe/admin/item/batch-edit.phtml:25
+#, php-format
+msgid "You are editing the following %s items"
+msgstr "Upravujete následující položky (celkem %s)"
+
+#: view/datascribe/admin/item/browse.phtml:9
+msgid "Browse records"
+msgstr "Procházet záznamy"
+
+#: view/datascribe/admin/item/browse.phtml:34
+#: view/datascribe/admin/record/browse.phtml:267
+msgid "Prioritized"
+msgstr "Prioritní"
+
+#: view/datascribe/admin/item/browse.phtml:38
+#: view/datascribe/admin/record/browse.phtml:227
+msgid "Submitted"
+msgstr "Odesláno"
+
+#: view/datascribe/admin/item/browse.phtml:42
+#: view/datascribe/admin/record/browse.phtml:247
+msgid "Reviewed"
+msgstr "Zkontrolováno"
+
+#: view/datascribe/admin/item/browse.phtml:67
+msgid "Items that need review"
+msgstr "Položky vyžadující kontrolu"
+
+#: view/datascribe/admin/item/browse.phtml:68
+msgid "All items that need review"
+msgstr "Všechny položky vyžadující kontrolu"
+
+#: view/datascribe/admin/item/browse.phtml:69
+msgid "All items that need initial review"
+msgstr "Všechny položky vyžadující úvodní kontrolu"
+
+#: view/datascribe/admin/item/browse.phtml:70
+msgid "All items that need re-review"
+msgstr "Všechny položky vyžadující opětovnou kontrolu"
+
+#: view/datascribe/admin/item/browse.phtml:71
+msgid "Items with values marked as invalid"
+msgstr "Položky s hodnotami označenými jako neplatné"
+
+#: view/datascribe/admin/item/browse.phtml:73
+msgid "Items I reviewed"
+msgstr "Položky, které jsem zkontroloval(a)"
+
+#: view/datascribe/admin/item/browse.phtml:74
+msgid "Items I reviewed that need re-review"
+msgstr "Mnou zkontrolované položky vyžadující opětovnou kontrolu"
+
+#: view/datascribe/admin/item/browse.phtml:75
+msgid "Items I reviewed that are not approved"
+msgstr "Mnou zkontrolované neschválené položky"
+
+#: view/datascribe/admin/item/browse.phtml:76
+msgid "Items I reviewed that are approved"
+msgstr "Mnou zkontrolované schválené položky"
+
+#: view/datascribe/admin/item/browse.phtml:80
+msgid "My new items"
+msgstr "Moje nové položky"
+
+#: view/datascribe/admin/item/browse.phtml:81
+msgid "My in progress items"
+msgstr "Moje rozpracované položky"
+
+#: view/datascribe/admin/item/browse.phtml:82
+msgid "My items that need review"
+msgstr "Moje položky vyžadující kontrolu"
+
+#: view/datascribe/admin/item/browse.phtml:83
+msgid "My items that are not approved"
+msgstr "Moje neschválené položky"
+
+#: view/datascribe/admin/item/browse.phtml:84
+msgid "My items that are approved"
+msgstr "Moje schválené položky"
+
+#: view/datascribe/admin/item/browse.phtml:86
+msgid "All items"
+msgstr "Všechny položky"
+
+#: view/datascribe/admin/item/browse.phtml:87
+msgid "All prioritized items"
+msgstr "Všechny prioritní položky"
+
+#: view/datascribe/admin/item/browse.phtml:88
+msgid "All unlocked and new items"
+msgstr "Všechny odemčené a nové položky"
+
+#: view/datascribe/admin/item/browse.phtml:89
+msgid "All unlocked and in progress items"
+msgstr "Všechny odemčené a rozpracované položky"
+
+#: view/datascribe/admin/item/browse.phtml:91
+msgid "All items that are not approved"
+msgstr "Všechny neschválené položky"
+
+#: view/datascribe/admin/item/browse.phtml:92
+msgid "All items that are approved"
+msgstr "Všechny schválené položky"
+
+#: view/datascribe/admin/item/browse.phtml:146
+#: view/datascribe/admin/item/show-details.phtml:31
+msgid "Last submitted"
+msgstr "Naposledy odesláno"
+
+#: view/datascribe/admin/item/browse.phtml:147
+#: view/datascribe/admin/item/show-details.phtml:48
+msgid "Last reviewed"
+msgstr "Naposledy zkontrolováno"
+
+#: view/datascribe/admin/item/browse.phtml:148
+msgid "Review status"
+msgstr "Stav kontroly"
+
+#: view/datascribe/admin/item/browse.phtml:156
+msgid "Select items"
+msgstr "Vybrat položky"
+
+#: view/datascribe/admin/item/browse.phtml:194
+#, php-format
+msgid "No items found. %s"
+msgstr "Nebyly nalezeny žádné položky. %s"
+
+#: view/datascribe/admin/item/browse.phtml:195
+msgid "Sync this dataset."
+msgstr "Synchronizujte tuto datovou sadu."
+
+#: view/datascribe/admin/item/browse.phtml:198
+msgid ""
+"If you have recently synced, the sync job likely has not finished<br>and/or "
+"you need to refresh this page."
+msgstr ""
+"Pokud jste synchronizaci spustili nedávno, úloha pravděpodobně ještě "
+"neskončila<br>a/nebo je potřeba obnovit tuto stránku."
+
+#: view/datascribe/admin/item/browse.phtml:201
+msgid "No items found."
+msgstr "Nebyly nalezeny žádné položky."
+
+#: view/datascribe/admin/item/search.phtml:16
+#: view/datascribe/admin/item/show-details.phtml:7
+msgid "DataScribe item"
+msgstr "Položka DataScribe"
+
+#: view/datascribe/admin/item/search.phtml:18
+#: view/datascribe/admin/item/show-details.phtml:11
+msgid "Omeka item"
+msgstr "Položka Omeka"
+
+#: view/datascribe/admin/item/show-details.phtml:1
+msgid "Item metadata"
+msgstr "Metadata položky"
+
+#: view/datascribe/admin/item/show-details.phtml:27
+msgid "Record count"
+msgstr "Počet záznamů"
+
+#: view/datascribe/admin/item/show-details.phtml:44
+#: view/datascribe/admin/record/browse.phtml:227
+msgid "Not submitted"
+msgstr "Neodesláno"
+
+#: view/datascribe/admin/item/show-details.phtml:61
+#: view/datascribe/admin/record/browse.phtml:247
+msgid "Not reviewed"
+msgstr "Nezkontrolováno"
+
+#: view/datascribe/admin/item/show-details.phtml:65
+msgid "Last locked"
+msgstr "Naposledy uzamčeno"
+
+#: view/datascribe/admin/item/show-details.phtml:78
+#: view/datascribe/admin/record/browse.phtml:207
+msgid "Unlocked"
+msgstr "Odemčeno"
+
+#: view/datascribe/admin/item/show-details.phtml:82
+msgid "Transcriber item notes"
+msgstr "Poznámky přepisovatele k položce"
+
+#: view/datascribe/admin/item/show-details.phtml:86
+msgid "Reviewer item notes"
+msgstr "Poznámky kontrolora k položce"
+
+#: view/datascribe/admin/project/add.phtml:7
+msgid "New project"
+msgstr "Nový projekt"
+
+#: view/datascribe/admin/project/add.phtml:10
+#: view/datascribe/admin/project/edit.phtml:10
+msgid "Configuration"
+msgstr "Nastavení"
+
+#: view/datascribe/admin/project/browse.phtml:5
+msgid "Projects"
+msgstr "Projekty"
+
+#: view/datascribe/admin/project/browse.phtml:88
+#, php-format
+msgid "No projects found. %s"
+msgstr "Nebyly nalezeny žádné projekty. %s"
+
+#: view/datascribe/admin/project/browse.phtml:89
+msgid "Add a new project."
+msgstr "Přidejte nový projekt."
+
+#: view/datascribe/admin/project/show-details.phtml:1
+msgid "Project metadata"
+msgstr "Metadata projektu"
+
+#: view/datascribe/admin/project/users-form.phtml:13
+msgid "Click on a user to add them to the project."
+msgstr "Kliknutím na uživatele ho přidáte do projektu."
+
+#: view/datascribe/admin/project/users-form.phtml:18
+msgid "Transcriber"
+msgstr "Přepisovatel"
+
+#: view/datascribe/admin/record/batch-edit-all.phtml:6
+#: view/datascribe/admin/record/batch-edit.phtml:6
+#: view/datascribe/admin/record/browse.phtml:43
+#: view/datascribe/admin/record/form.phtml:13
+#: view/datascribe/admin/record/search.phtml:7
+msgid "DataScribe: Item"
+msgstr "DataScribe: Položka"
+
+#: view/datascribe/admin/record/browse.phtml:124
+msgid "View record values"
+msgstr "Zobrazit hodnoty záznamu"
+
+#: view/datascribe/admin/record/browse.phtml:187
+msgid "Add new record"
+msgstr "Přidat nový záznam"
+
+#: view/datascribe/admin/record/browse.phtml:196
+msgid "Item actions"
+msgstr "Akce položky"
+
+#: view/datascribe/admin/record/browse.phtml:199
+msgid "Item status:"
+msgstr "Stav položky:"
+
+#: view/datascribe/admin/record/browse.phtml:206
+msgid "Lock status:"
+msgstr "Stav uzamčení:"
+
+#: view/datascribe/admin/record/browse.phtml:207
+msgid "Locked"
+msgstr "Uzamčeno"
+
+#: view/datascribe/admin/record/browse.phtml:213
+#, php-format
+msgid "Last locked to %s on %s"
+msgstr "Naposledy uzamčeno pro: %s dne %s"
+
+#: view/datascribe/admin/record/browse.phtml:226
+msgid "Submission status:"
+msgstr "Stav odeslání:"
+
+#: view/datascribe/admin/record/browse.phtml:233
+#, php-format
+msgid "Last submitted by %s on %s"
+msgstr "Naposledy odeslal(a) %s dne %s"
+
+#: view/datascribe/admin/record/browse.phtml:246
+msgid "Review status:"
+msgstr "Stav kontroly:"
+
+#: view/datascribe/admin/record/browse.phtml:253
+#, php-format
+msgid "Last reviewed by %s on %s"
+msgstr "Naposledy zkontroloval(a) %s dne %s"
+
+#: view/datascribe/admin/record/browse.phtml:266
+msgid "Priority status:"
+msgstr "Stav priority:"
+
+#: view/datascribe/admin/record/browse.phtml:267
+msgid "Not prioritized"
+msgstr "Neprioritní"
+
+#: view/datascribe/admin/record/browse.phtml:273
+#, php-format
+msgid "Last prioritized by %s on %s"
+msgstr "Naposledy označil(a) jako prioritní: %s dne %s"
+
+#: view/datascribe/admin/record/browse.phtml:285
+#: view/datascribe/admin/record/form.phtml:149
+#: view/datascribe/admin/record/show-details.phtml:55
+msgid "Transcriber record notes"
+msgstr "Poznámky přepisovatele k záznamu"
+
+#: view/datascribe/admin/record/browse.phtml:291
+#: view/datascribe/admin/record/form.phtml:155
+#: view/datascribe/admin/record/show-details.phtml:59
+msgid "Reviewer record notes"
+msgstr "Poznámky kontrolora k záznamu"
+
+#: view/datascribe/admin/record/form-sidebars.phtml:5
+#: view/datascribe/admin/record/form-sidebars.phtml:21
+msgid "Delete records"
+msgstr "Smazat záznamy"
+
+#: view/datascribe/admin/record/form-sidebars.phtml:6
+msgid "Are you sure you would like to delete the selected records?"
+msgstr "Opravdu chcete smazat vybrané záznamy?"
+
+#: view/datascribe/admin/record/form-sidebars.phtml:8
+#: view/datascribe/admin/record/form-sidebars.phtml:24
+#, php-format
+msgid ""
+"%1$s: this action will permanently delete %2$s records and cannot be undone."
+msgstr ""
+"%1$s: tato akce trvale smaže záznamy (celkem %2$s) a nelze ji vrátit zpět."
+
+#: view/datascribe/admin/record/form-sidebars.phtml:22
+msgid ""
+"Are you sure you would like to delete all records on all pages of this "
+"result?"
+msgstr ""
+"Opravdu chcete smazat všechny záznamy na všech stránkách tohoto výsledku?"
+
+#: view/datascribe/admin/record/form.phtml:13
+msgid "New record"
+msgstr "Nový záznam"
+
+#: view/datascribe/admin/record/form.phtml:15
+#: view/datascribe/admin/record/show.phtml:6
+msgid "DataScribe: Record"
+msgstr "DataScribe: Záznam"
+
+#: view/datascribe/admin/record/form.phtml:20
+msgid ""
+"This record belongs to an approved item. The item will revert to \"not "
+"reviewed\" once you save this record."
+msgstr ""
+"Tento záznam patří ke schválené položce. Po uložení záznamu se stav položky "
+"změní zpět na „nezkontrolováno“."
+
+#: view/datascribe/admin/record/form.phtml:24
+msgid "Previous records"
+msgstr "Předchozí záznamy"
+
+#: view/datascribe/admin/record/form.phtml:27
+msgid "Enable focus mode"
+msgstr "Zapnout režim soustředění"
+
+#: view/datascribe/admin/record/form.phtml:28
+msgid "Enable fast entry mode"
+msgstr "Zapnout režim rychlého zadávání"
+
+#: view/datascribe/admin/record/form.phtml:31
+msgid "Horizontal view"
+msgstr "Vodorovné zobrazení"
+
+#: view/datascribe/admin/record/form.phtml:32
+msgid "Vertical view"
+msgstr "Svislé zobrazení"
+
+#: view/datascribe/admin/record/form.phtml:35
+#: view/datascribe/admin/record/form.phtml:169
+msgid "Guidelines"
+msgstr "Pokyny"
+
+#: view/datascribe/admin/record/form.phtml:55
+msgid "Add another "
+msgstr "Přidat další "
+
+#: view/datascribe/admin/record/form.phtml:57
+msgid "Return to records"
+msgstr "Vrátit se na záznamy"
+
+#: view/datascribe/admin/record/form.phtml:58
+msgid "Stay on this record"
+msgstr "Zůstat na tomto záznamu"
+
+#: view/datascribe/admin/record/form.phtml:80
+msgid "This field's data type is unknown. The value cannot be added."
+msgstr "Datový typ tohoto pole je neznámý. Hodnotu nelze přidat."
+
+#: view/datascribe/admin/record/form.phtml:84
+msgid "This field's data type is unknown. The value cannot be edited."
+msgstr "Datový typ tohoto pole je neznámý. Hodnotu nelze upravit."
+
+#: view/datascribe/admin/record/form.phtml:86
+msgid ""
+"This value is invalid. Please correct it below and save this form to update."
+msgstr ""
+"Tato hodnota je neplatná. Opravte ji prosím níže a uložte formulář pro "
+"aktualizaci."
+
+#: view/datascribe/admin/record/form.phtml:88
+msgid ""
+"This value is marked as invalid but does not appear to be invalid. Either "
+"re-validate the dataset or save this form as-is."
+msgstr ""
+"Tato hodnota je označena jako neplatná, ale nezdá se být chybná. Buď datovou"
+" sadu znovu ověřte, nebo tento formulář uložte tak, jak je."
+
+#: view/datascribe/admin/record/form.phtml:98
+msgid "Is missing"
+msgstr "Chybí"
+
+#: view/datascribe/admin/record/form.phtml:99
+msgid "Is illegible"
+msgstr "Nečitelné"
+
+#: view/datascribe/admin/record/form.phtml:100
+msgid "Reset value"
+msgstr "Obnovit hodnotu"
+
+#: view/datascribe/admin/record/form.phtml:109
+#, php-format
+msgid "This dataset has no form. %s"
+msgstr "Tato datová sada nemá formulář. %s"
+
+#: view/datascribe/admin/record/form.phtml:110
+msgid "Build the form."
+msgstr "Vytvořte formulář."
+
+#: view/datascribe/admin/record/form.phtml:113
+msgid "This dataset has no form."
+msgstr "Tato datová sada nemá formulář."
+
+#: view/datascribe/admin/record/form.phtml:119
+msgid "Record actions"
+msgstr "Akce záznamu"
+
+#: view/datascribe/admin/record/form.phtml:166
+msgid "Next records"
+msgstr "Další záznamy"
+
+#: view/datascribe/admin/record/media-viewer.phtml:25
+#, php-format
+msgid "%s. %s"
+msgstr "%s. %s"
+
+#: view/datascribe/admin/record/media-viewer.phtml:33
+msgid "Previous media"
+msgstr "Předchozí médium"
+
+#: view/datascribe/admin/record/media-viewer.phtml:34
+msgid "Next media"
+msgstr "Další médium"
+
+#: view/datascribe/admin/record/media-viewer.phtml:39
+msgid "Zoom in"
+msgstr "Přiblížit"
+
+#: view/datascribe/admin/record/media-viewer.phtml:40
+msgid "Zoom out"
+msgstr "Oddálit"
+
+#: view/datascribe/admin/record/media-viewer.phtml:41
+msgid "Rotate left"
+msgstr "Otočit vlevo"
+
+#: view/datascribe/admin/record/media-viewer.phtml:42
+msgid "Rotate right"
+msgstr "Otočit vpravo"
+
+#: view/datascribe/admin/record/show-details.phtml:1
+msgid "Record metadata"
+msgstr "Metadata záznamu"
+
+#: view/datascribe/admin/record/show-details.phtml:7
+msgid "Primary value"
+msgstr "Hlavní hodnota"
+
+#: src/DatascribeDataType/Textarea.php:13
+msgid "Textarea"
+msgstr "Textová oblast"
+
+#: src/DatascribeDataType/Textarea.php:19
+msgid "Textarea label"
+msgstr "Popisek textové oblasti"
+
+#: src/DatascribeDataType/Textarea.php:24
+msgid "Rows"
+msgstr "Řádky"
+
+#: src/DatascribeDataType/Textarea.php:30 src/DatascribeDataType/Text.php:24
+msgid "Minimum length"
+msgstr "Minimální délka"
+
+#: src/DatascribeDataType/Textarea.php:31 src/DatascribeDataType/Text.php:25
+msgid ""
+"The minimum number of characters long the input can be and still be "
+"considered valid."
+msgstr ""
+"Minimální počet znaků, který musí vstup obsahovat, aby byl považován za "
+"platný."
+
+#: src/DatascribeDataType/Textarea.php:37 src/DatascribeDataType/Text.php:31
+msgid "Maximum length"
+msgstr "Maximální délka"
+
+#: src/DatascribeDataType/Textarea.php:38 src/DatascribeDataType/Text.php:32
+msgid "The maximum number of characters the input should accept."
+msgstr "Maximální počet znaků, který má vstup přijmout."
+
+#: src/DatascribeDataType/Textarea.php:44 src/DatascribeDataType/Text.php:38
+#: src/DatascribeDataType/Number.php:42
+msgid "Placeholder"
+msgstr "Zástupný text"
+
+#: src/DatascribeDataType/Textarea.php:45 src/DatascribeDataType/Text.php:39
+#: src/DatascribeDataType/Number.php:43
+msgid "An exemplar value to display in the input field whenever it is empty."
+msgstr "Ukázková hodnota zobrazovaná ve vstupním poli, pokud je prázdné."
+
+#: src/DatascribeDataType/Textarea.php:50 src/DatascribeDataType/Text.php:44
+#: src/DatascribeDataType/Number.php:48
+msgid "Regex pattern"
+msgstr "Regulární výraz"
+
+#: src/DatascribeDataType/Textarea.php:51 src/DatascribeDataType/Text.php:45
+#: src/DatascribeDataType/Number.php:49
+msgid ""
+"A regular expression the input's contents must match in order to be valid."
+msgstr "Regulární výraz, kterému musí obsah vstupu odpovídat, aby byl platný."
+
+#: src/DatascribeDataType/Textarea.php:56 src/DatascribeDataType/Text.php:50
+#: src/DatascribeDataType/AbstractSelection.php:24
+#: src/DatascribeDataType/Number.php:54
+msgid "Default value"
+msgstr "Výchozí hodnota"
+
+#: src/DatascribeDataType/Unknown.php:22 src/DatascribeDataType/Unknown.php:54
+msgid "Unknown data type"
+msgstr "Neznámý datový typ"
+
+#: src/DatascribeDataType/Unknown.php:28
+msgid "Field data"
+msgstr "Data pole"
+
+#: src/DatascribeDataType/Unknown.php:60
+msgid "Value text"
+msgstr "Text hodnoty"
+
+#: src/DatascribeDataType/Datetime.php:11
+msgid "DateTime"
+msgstr "Datum a čas"
+
+#: src/DatascribeDataType/Select.php:22 src/Form/Element/Radio.php:17
+msgid "[No selection]"
+msgstr "[Bez výběru]"
+
+#: src/DatascribeDataType/Checkbox.php:15
+msgid "Checkbox"
+msgstr "Zaškrtávací pole"
+
+#: src/DatascribeDataType/Checkbox.php:21
+msgid "Checkbox label"
+msgstr "Popisek zaškrtávacího pole"
+
+#: src/DatascribeDataType/Checkbox.php:26
+msgid "Checked value"
+msgstr "Zaškrtnutá hodnota"
+
+#: src/DatascribeDataType/Checkbox.php:31
+msgid "Unhecked value"
+msgstr "Nezaškrtnutá hodnota"
+
+#: src/DatascribeDataType/Checkbox.php:36
+msgid "Checked by default"
+msgstr "Ve výchozím stavu zaškrtnuto"
+
+#: src/DatascribeDataType/Checkbox.php:70
+msgid "Check"
+msgstr "Zaškrtnout"
+
+#: src/DatascribeDataType/Text.php:19
+msgid "Text input label"
+msgstr "Popisek textového pole"
+
+#: src/DatascribeDataType/Text.php:55 src/DatascribeDataType/Number.php:59
+msgid "Datalist"
+msgstr "Seznam návrhů"
+
+#: src/DatascribeDataType/Text.php:56 src/DatascribeDataType/Number.php:60
+msgid "Recommended options available to choose, separated by new lines."
+msgstr "Doporučené možnosti k výběru oddělené novými řádky."
+
+#: src/DatascribeDataType/AbstractDatetime.php:42
+msgid "Minimum year"
+msgstr "Minimální rok"
+
+#: src/DatascribeDataType/AbstractDatetime.php:54
+msgid "Maximum year"
+msgstr "Maximální rok"
+
+#: src/DatascribeDataType/AbstractDatetime.php:64
+msgid "Default year"
+msgstr "Výchozí rok"
+
+#: src/DatascribeDataType/AbstractDatetime.php:74
+msgid "Default month"
+msgstr "Výchozí měsíc"
+
+#: src/DatascribeDataType/AbstractDatetime.php:81
+msgid "Default day"
+msgstr "Výchozí den"
+
+#: src/DatascribeDataType/AbstractDatetime.php:91
+msgid "Default hour"
+msgstr "Výchozí hodina"
+
+#: src/DatascribeDataType/AbstractDatetime.php:98
+msgid "Default minute"
+msgstr "Výchozí minuta"
+
+#: src/DatascribeDataType/AbstractDatetime.php:105
+msgid "Default second"
+msgstr "Výchozí sekunda"
+
+#: src/DatascribeDataType/AbstractDatetime.php:154
+msgid "Year"
+msgstr "Rok"
+
+#: src/DatascribeDataType/AbstractDatetime.php:168
+msgid "Month"
+msgstr "Měsíc"
+
+#: src/DatascribeDataType/AbstractDatetime.php:182
+msgid "Day"
+msgstr "Den"
+
+#: src/DatascribeDataType/AbstractDatetime.php:199
+msgid "Hour"
+msgstr "Hodina"
+
+#: src/DatascribeDataType/AbstractDatetime.php:213
+msgid "Minute"
+msgstr "Minuta"
+
+#: src/DatascribeDataType/AbstractDatetime.php:227
+msgid "Second"
+msgstr "Sekunda"
+
+#: src/DatascribeDataType/Radio.php:12
+msgid "Radio"
+msgstr "Přepínač"
+
+#: src/DatascribeDataType/AbstractSelection.php:12
+msgid "Selection label"
+msgstr "Popisek výběru"
+
+#: src/DatascribeDataType/AbstractSelection.php:18
+msgid "The selection options separated by new lines."
+msgstr "Možnosti výběru oddělené novými řádky."
+
+#: src/DatascribeDataType/Number.php:13 src/DatascribeDataType/Number.php:121
+msgid "Number"
+msgstr "Číslo"
+
+#: src/DatascribeDataType/Number.php:19
+msgid "Number input label"
+msgstr "Popisek číselného pole"
+
+#: src/DatascribeDataType/Number.php:24
+msgid "Minimum value"
+msgstr "Minimální hodnota"
+
+#: src/DatascribeDataType/Number.php:25
+msgid "The minimum value to accept for this input."
+msgstr "Minimální hodnota přijímaná pro tento vstup."
+
+#: src/DatascribeDataType/Number.php:30
+msgid "Maximum value"
+msgstr "Maximální hodnota"
+
+#: src/DatascribeDataType/Number.php:31
+msgid "The maximum value to accept for this input."
+msgstr "Maximální hodnota přijímaná pro tento vstup."
+
+#: src/DatascribeDataType/Number.php:36
+msgid "Stepping interval"
+msgstr "Krok"
+
+#: src/DatascribeDataType/Number.php:37
+msgid "A number that specifies the granularity that the value must adhere to."
+msgstr "Číslo určující krok, kterému musí hodnota odpovídat."
+
+#: src/DatascribeDataType/Time.php:11
+msgid "Time"
+msgstr "Čas"
+
+#: src/ViewHelper/breadcrumbs_route_map.php:35
+msgid "Record"
+msgstr "Záznam"
+
+#: src/Api/Representation/DatascribeItemRepresentation.php:243
+#: src/Form/ItemSearchForm.php:21
+msgid "Approved"
+msgstr "Schváleno"
+
+#: src/Api/Adapter/DatascribeRecordAdapter.php:162
+msgid "Invalid item format passed in request."
+msgstr "V požadavku byl předán neplatný formát položky."
+
+#: src/Api/Adapter/DatascribeRecordAdapter.php:166
+#: src/Api/Adapter/DatascribeDatasetAdapter.php:63
+msgid "Invalid owner format passed in request."
+msgstr "V požadavku byl předán neplatný formát vlastníka."
+
+#: src/Api/Adapter/DatascribeRecordAdapter.php:170
+msgid "Invalid values format passed in request."
+msgstr "V požadavku byl předán neplatný formát hodnot."
+
+#: src/Api/Adapter/DatascribeRecordAdapter.php:298
+msgid "Missing item."
+msgstr "Chybějící položka."
+
+#: src/Api/Adapter/DatascribeRecordAdapter.php:305
+msgid "Invalid field. Field not in dataset."
+msgstr "Neplatné pole. Pole není součástí datové sady."
+
+#: src/Api/Adapter/DatascribeRecordAdapter.php:312
+#, php-format
+msgid "Invalid value text for field \"%s\"."
+msgstr "Neplatný text hodnoty pro pole „%s“."
+
+#: src/Api/Adapter/DatascribeProjectAdapter.php:82
+msgid "An owner must have an ID"
+msgstr "Vlastník musí mít ID"
+
+#: src/Api/Adapter/DatascribeProjectAdapter.php:149
+#: src/Api/Adapter/DatascribeDatasetAdapter.php:201
+#, php-format
+msgid "The name \"%s\" is already taken."
+msgstr "Název „%s“ je již obsazen."
+
+#: src/Api/Adapter/DatascribeProjectAdapter.php:154
+msgid "A project name must not be null"
+msgstr "Název projektu nesmí být null"
+
+#: src/Api/Adapter/DatascribeDatasetAdapter.php:56
+msgid "Invalid project format passed in request."
+msgstr "V požadavku byl předán neplatný formát projektu."
+
+#: src/Api/Adapter/DatascribeDatasetAdapter.php:60
+msgid "Invalid item set format passed in request."
+msgstr "V požadavku byl předán neplatný formát sady položek."
+
+#: src/Api/Adapter/DatascribeDatasetAdapter.php:67
+msgid "Invalid fields format passed in request."
+msgstr "V požadavku byl předán neplatný formát polí."
+
+#: src/Api/Adapter/DatascribeDatasetAdapter.php:206
+msgid "A dataset name must not be null"
+msgstr "Název datové sady nesmí být null"
+
+#: src/Api/Adapter/DatascribeDatasetAdapter.php:209
+msgid "A project must not be null"
+msgstr "Projekt nesmí být null"
+
+#: src/Api/Adapter/DatascribeDatasetAdapter.php:215
+#, php-format
+msgid "Invalid field data for field \"%s\"."
+msgstr "Neplatná data pole pro pole „%s“."
+
+#: src/Api/Adapter/DatascribeItemAdapter.php:36
+msgid ""
+"The DatascribeItemAdapter adapter does not implement the create operation."
+msgstr "Adaptér DatascribeItemAdapter neimplementuje operaci vytvoření."
+
+#: src/Api/Adapter/DatascribeItemAdapter.php:609
+msgid "A DataScribe dataset must not be null"
+msgstr "Datová sada DataScribe nesmí být null"
+
+#: src/Api/Adapter/DatascribeItemAdapter.php:612
+msgid "An item must not be null"
+msgstr "Položka nesmí být null"
+
+#: src/Controller/Admin/RecordController.php:53
+#, php-format
+msgid "Item successfully updated and submitted for review. %s"
+msgstr "Položka byla úspěšně aktualizována a odeslána ke kontrole. %s"
+
+#: src/Controller/Admin/RecordController.php:65
+#, php-format
+msgid "Item successfully updated and marked as approved. %s"
+msgstr "Položka byla úspěšně aktualizována a označena jako schválená. %s"
+
+#: src/Controller/Admin/RecordController.php:75
+msgid "Item successfully updated."
+msgstr "Položka byla úspěšně aktualizována."
+
+#: src/Controller/Admin/RecordController.php:188
+msgid "Record successfully added. Add another record below."
+msgstr "Záznam byl úspěšně přidán. Níže přidejte další záznam."
+
+#: src/Controller/Admin/RecordController.php:191
+msgid "Record successfully added. Continue editing it below."
+msgstr "Záznam byl úspěšně přidán. Níže jej můžete dále upravovat."
+
+#: src/Controller/Admin/RecordController.php:194
+msgid "Record successfully added."
+msgstr "Záznam byl úspěšně přidán."
+
+#: src/Controller/Admin/RecordController.php:254
+msgid "Record successfully saved. Continue editing it below."
+msgstr "Záznam byl úspěšně uložen. Níže jej můžete dále upravovat."
+
+#: src/Controller/Admin/RecordController.php:257
+msgid "Record successfully saved."
+msgstr "Záznam byl úspěšně uložen."
+
+#: src/Controller/Admin/RecordController.php:311
+msgid "Record successfully deleted"
+msgstr "Záznam byl úspěšně smazán"
+
+#: src/Controller/Admin/RecordController.php:351
+#: src/Controller/Admin/DatasetRecordController.php:124
+msgid "Records successfully edited."
+msgstr "Záznamy byly úspěšně upraveny."
+
+#: src/Controller/Admin/RecordController.php:405
+#: src/Controller/Admin/DatasetRecordController.php:175
+msgid "Editing records. This may take a while."
+msgstr "Probíhá úprava záznamů. To může chvíli trvat."
+
+#: src/Controller/Admin/RecordController.php:439
+#: src/Controller/Admin/DatasetRecordController.php:207
+msgid "You must select at least one record to batch delete."
+msgstr "Pro hromadné smazání musíte vybrat alespoň jeden záznam."
+
+#: src/Controller/Admin/RecordController.php:448
+#: src/Controller/Admin/DatasetRecordController.php:216
+msgid "Records successfully deleted"
+msgstr "Záznamy byly úspěšně smazány"
+
+#: src/Controller/Admin/RecordController.php:487
+#: src/Controller/Admin/DatasetRecordController.php:254
+msgid "Deleting records. This may take a while."
+msgstr "Probíhá mazání záznamů. To může chvíli trvat."
+
+#: src/Controller/Admin/DatasetController.php:52
+msgid "Dataset successfully created."
+msgstr "Datová sada byla úspěšně vytvořena."
+
+#: src/Controller/Admin/DatasetController.php:89
+msgid "Dataset successfully edited."
+msgstr "Datová sada byla úspěšně upravena."
+
+#: src/Controller/Admin/DatasetController.php:120
+msgid "Dataset successfully deleted"
+msgstr "Datová sada byla úspěšně smazána"
+
+#: src/Controller/Admin/DatasetController.php:184
+#, php-format
+msgid "Syncing dataset. This may take a while. %s"
+msgstr "Probíhá synchronizace datové sady. To může chvíli trvat. %s"
+
+#: src/Controller/Admin/DatasetController.php:208
+#, php-format
+msgid "Validating dataset. This may take a while. %s"
+msgstr "Probíhá ověřování datové sady. To může chvíli trvat. %s"
+
+#: src/Controller/Admin/DatasetController.php:232
+#, php-format
+msgid "Exporting dataset. This may take a while. %s"
+msgstr "Probíhá export datové sady. To může chvíli trvat. %s"
+
+#: src/Controller/Admin/DatasetController.php:263
+msgid "Dataset successfully moved"
+msgstr "Datová sada byla úspěšně přesunuta"
+
+#: src/Controller/Admin/ProjectController.php:23
+msgid "Project successfully created."
+msgstr "Projekt byl úspěšně vytvořen."
+
+#: src/Controller/Admin/ProjectController.php:52
+msgid "Project successfully edited."
+msgstr "Projekt byl úspěšně upraven."
+
+#: src/Controller/Admin/ProjectController.php:77
+msgid "Project successfully deleted"
+msgstr "Projekt byl úspěšně smazán"
+
+#: src/Controller/Admin/ItemController.php:38
+#, php-format
+msgid "This dataset has no item set. %s"
+msgstr "Tato datová sada nemá přiřazenou sadu položek. %s"
+
+#: src/Controller/Admin/ItemController.php:145
+msgid "Items successfully edited."
+msgstr "Položky byly úspěšně upraveny."
+
+#: src/Form/RecordForm.php:136
+msgid "Invalid value"
+msgstr "Neplatná hodnota"
+
+#: src/Form/RecordForm.php:147
+msgid "Set to null"
+msgstr "Nastavit na null"
+
+#: src/Form/AbstractForm.php:101
+msgid "Lock to transcriber"
+msgstr "Uzamknout pro přepisovatele"
+
+#: src/Form/AbstractForm.php:105
+msgid "Lock to reviewer"
+msgstr "Uzamknout pro kontrolora"
+
+#: src/Form/AbstractForm.php:109
+msgid "Lock to admin"
+msgstr "Uzamknout pro správce"
+
+#: src/Form/ItemBatchForm.php:11 src/Form/ItemForm.php:66
+msgid "Unlock"
+msgstr "Odemknout"
+
+#: src/Form/ItemBatchForm.php:12 src/Form/ItemForm.php:69
+msgid "Lock to me"
+msgstr "Uzamknout pro mě"
+
+#: src/Form/ItemBatchForm.php:18
+msgid "Lock action"
+msgstr "Akce uzamčení"
+
+#: src/Form/ItemBatchForm.php:31
+msgid "Review action"
+msgstr "Akce kontroly"
+
+#: src/Form/ItemBatchForm.php:34 src/Form/ItemForm.php:48
+msgid "Mark as approved"
+msgstr "Označit jako schválené"
+
+#: src/Form/ItemBatchForm.php:35 src/Form/ItemForm.php:51
+msgid "Mark as not approved"
+msgstr "Označit jako neschválené"
+
+#: src/Form/ItemBatchForm.php:36 src/Form/ItemForm.php:54
+msgid "Mark as not reviewed"
+msgstr "Označit jako nezkontrolované"
+
+#: src/Form/ItemBatchForm.php:48
+msgid "Priority action"
+msgstr "Akce priority"
+
+#: src/Form/ItemBatchForm.php:51 src/Form/ItemForm.php:84
+msgid "Mark as prioritized"
+msgstr "Označit jako prioritní"
+
+#: src/Form/ItemBatchForm.php:52 src/Form/ItemForm.php:87
+msgid "Mark as not prioritized"
+msgstr "Označit jako neprioritní"
+
+#: src/Form/RecordSearchForm.php:14
+msgid "Needs review?"
+msgstr "Vyžaduje kontrolu?"
+
+#: src/Form/RecordSearchForm.php:23 src/Form/RecordSearchForm.php:40
+#: src/Form/RecordSearchForm.php:57
+msgid "Select one"
+msgstr "Vyberte jednu možnost"
+
+#: src/Form/RecordSearchForm.php:31
+msgid "Needs work?"
+msgstr "Vyžaduje dopracování?"
+
+#: src/Form/RecordSearchForm.php:48
+msgid "Has invalid values?"
+msgstr "Obsahuje neplatné hodnoty?"
+
+#: src/Form/RecordSearchForm.php:75 src/Form/RecordSearchForm.php:93
+msgid "Select user"
+msgstr "Vyberte uživatele"
+
+#: src/Form/RecordSearchForm.php:87
+msgid "Modified by"
+msgstr "Upravil(a)"
+
+#: src/Form/RecordSearchForm.php:101 src/Form/ItemSearchForm.php:105
+msgid "Transcriber notes status"
+msgstr "Stav poznámek přepisovatele"
+
+#: src/Form/RecordSearchForm.php:104 src/Form/RecordSearchForm.php:120
+#: src/Form/ItemSearchForm.php:108 src/Form/ItemSearchForm.php:124
+msgid "Has notes"
+msgstr "Obsahuje poznámky"
+
+#: src/Form/RecordSearchForm.php:105 src/Form/RecordSearchForm.php:121
+#: src/Form/ItemSearchForm.php:109 src/Form/ItemSearchForm.php:125
+msgid "Has no notes"
+msgstr "Bez poznámek"
+
+#: src/Form/RecordSearchForm.php:110 src/Form/RecordSearchForm.php:126
+#: src/Form/ItemSearchForm.php:26 src/Form/ItemSearchForm.php:50
+#: src/Form/ItemSearchForm.php:74 src/Form/ItemSearchForm.php:98
+#: src/Form/ItemSearchForm.php:114 src/Form/ItemSearchForm.php:130
+msgid "Select status"
+msgstr "Vyberte stav"
+
+#: src/Form/RecordSearchForm.php:117 src/Form/ItemSearchForm.php:121
+msgid "Reviewer notes status"
+msgstr "Stav poznámek kontrolora"
+
+#: src/Form/RecordSearchForm.php:133 src/Form/ItemSearchForm.php:137
+msgid "Search transcriber notes"
+msgstr "Hledat v poznámkách přepisovatele"
+
+#: src/Form/RecordSearchForm.php:140 src/Form/ItemSearchForm.php:144
+msgid "Search reviewer notes"
+msgstr "Hledat v poznámkách kontrolora"
+
+#: src/Form/DatasetForm.php:85
+msgid "Enter the name of this dataset."
+msgstr "Zadejte název této datové sady."
+
+#: src/Form/DatasetForm.php:97
+msgid "Enter the description of this dataset."
+msgstr "Zadejte popis této datové sady."
+
+#: src/Form/DatasetForm.php:109
+msgid "Enter guidelines for transcribing this dataset."
+msgstr "Zadejte pokyny pro přepis této datové sady."
+
+#: src/Form/DatasetForm.php:121
+msgid ""
+"Select the item set used to synchronize dataset items. Once synchronized, "
+"this dataset will contain every item in this item set."
+msgstr ""
+"Vyberte sadu položek použitou k synchronizaci položek datové sady. Po "
+"synchronizaci bude tato datová sada obsahovat všechny položky z této sady "
+"položek."
+
+#: src/Form/DatasetForm.php:127
+msgid "Select an item set"
+msgstr "Vyberte sadu položek"
+
+#: src/Form/DatasetForm.php:135
+msgid "Revert review status"
+msgstr "Vrátit stav kontroly"
+
+#: src/Form/DatasetForm.php:136
+msgid ""
+"Check this to automatically revert an approved item's review status to \"not"
+" reviewed\" when a record belonging to the item is added or modified. The "
+"default behavior is to retain the approved review status."
+msgstr ""
+"Zaškrtnutím zajistíte automatické vrácení stavu kontroly schválené položky "
+"na „nezkontrolováno“ při přidání nebo úpravě jejího záznamu. Výchozím "
+"chováním je zachování stavu schváleno."
+
+#: src/Form/DatasetForm.php:146
+msgid "Export missing and illegible"
+msgstr "Exportovat chybějící a nečitelné"
+
+#: src/Form/DatasetForm.php:147
+msgid ""
+"Check this to flag values as missing and/or illegible in the exported "
+"dataset. This will add two columns to the right of every value: is_missing "
+"and is_illegible. The default behavior is to omit the is_missing and "
+"is_illegible columns."
+msgstr ""
+"Zaškrtnutím označujete v exportované datové sadě chybějící a/nebo nečitelné "
+"hodnoty. Napravo od každé hodnoty se přidají dva sloupce: is_missing a "
+"is_illegible. Výchozím chováním je tyto sloupce vynechat."
+
+#: src/Form/DatasetForm.php:157
+msgid "Import form"
+msgstr "Importovat formulář"
+
+#: src/Form/DatasetForm.php:158
+msgid "You may import fields that were exported from another form."
+msgstr "Můžete importovat pole exportovaná z jiného formuláře."
+
+#: src/Form/DatasetForm.php:268
+msgid "Field name"
+msgstr "Název pole"
+
+#: src/Form/DatasetForm.php:277
+msgid "Field description"
+msgstr "Popis pole"
+
+#: src/Form/DatasetForm.php:286
+msgid "Field is primary"
+msgstr "Pole je hlavní"
+
+#: src/Form/DatasetForm.php:295
+msgid "Field is required"
+msgstr "Pole je povinné"
+
+#: src/Form/ItemSearchForm.php:19
+msgid "Need review"
+msgstr "Vyžaduje kontrolu"
+
+#: src/Form/ItemSearchForm.php:33
+msgid "Submitted by"
+msgstr "Odeslal(a)"
+
+#: src/Form/ItemSearchForm.php:44
+msgid "Submitted status"
+msgstr "Stav odeslání"
+
+#: src/Form/ItemSearchForm.php:57
+msgid "Reviewed by"
+msgstr "Zkontroloval(a)"
+
+#: src/Form/ItemSearchForm.php:68
+msgid "Reviewed status"
+msgstr "Stav kontroly"
+
+#: src/Form/ItemSearchForm.php:81
+msgid "Locked by"
+msgstr "Uzamkl(a)"
+
+#: src/Form/ItemSearchForm.php:92
+msgid "Locked status"
+msgstr "Stav uzamčení"
+
+#: src/Form/Element/MonthSelect.php:11
+msgid "January"
+msgstr "Leden"
+
+#: src/Form/Element/MonthSelect.php:12
+msgid "February"
+msgstr "Únor"
+
+#: src/Form/Element/MonthSelect.php:13
+msgid "March"
+msgstr "Březen"
+
+#: src/Form/Element/MonthSelect.php:14
+msgid "April"
+msgstr "Duben"
+
+#: src/Form/Element/MonthSelect.php:15
+msgid "May"
+msgstr "Květen"
+
+#: src/Form/Element/MonthSelect.php:16
+msgid "June"
+msgstr "Červen"
+
+#: src/Form/Element/MonthSelect.php:17
+msgid "July"
+msgstr "Červenec"
+
+#: src/Form/Element/MonthSelect.php:18
+msgid "August"
+msgstr "Srpen"
+
+#: src/Form/Element/MonthSelect.php:19
+msgid "September"
+msgstr "Září"
+
+#: src/Form/Element/MonthSelect.php:20
+msgid "October"
+msgstr "Říjen"
+
+#: src/Form/Element/MonthSelect.php:21
+msgid "November"
+msgstr "Listopad"
+
+#: src/Form/Element/MonthSelect.php:22
+msgid "December"
+msgstr "Prosinec"
+
+#: src/Form/ProjectForm.php:15
+msgid "Enter the name of this project."
+msgstr "Zadejte název tohoto projektu."
+
+#: src/Form/ProjectForm.php:27
+msgid "Enter the description of this project."
+msgstr "Zadejte popis tohoto projektu."
+
+#: src/Form/ItemForm.php:33
+msgid "Submit for review"
+msgstr "Odeslat ke kontrole"
+
+#: src/Form/ItemForm.php:36
+msgid "Mark as not submitted"
+msgstr "Označit jako neodeslané"
+
+#: src/Form/RecordBatchForm.php:14
+msgid "Needs review action"
+msgstr "Akce požadavku na kontrolu"
+
+#: src/Form/RecordBatchForm.php:17
+msgid "Mark as needs review"
+msgstr "Označit jako vyžadující kontrolu"
+
+#: src/Form/RecordBatchForm.php:18
+msgid "Mark as does not need review"
+msgstr "Označit jako nevyžadující kontrolu"
+
+#: src/Form/RecordBatchForm.php:30
+msgid "Needs work action"
+msgstr "Akce požadavku na dopracování"
+
+#: src/Form/RecordBatchForm.php:33
+msgid "Mark as needs work"
+msgstr "Označit jako vyžadující dopracování"
+
+#: src/Form/RecordBatchForm.php:34
+msgid "Mark as does not need work"
+msgstr "Označit jako nevyžadující dopracování"
+
+#: src/Form/RecordBatchForm.php:73
+msgid "Is missing action"
+msgstr "Akce označení chybějící hodnoty"
+
+#: src/Form/RecordBatchForm.php:76
+msgid "Mark as missing"
+msgstr "Označit jako chybějící"
+
+#: src/Form/RecordBatchForm.php:77
+msgid "Mark as not missing"
+msgstr "Označit jako nechybějící"
+
+#: src/Form/RecordBatchForm.php:89
+msgid "Is illegible action"
+msgstr "Akce označení nečitelné hodnoty"
+
+#: src/Form/RecordBatchForm.php:92
+msgid "Mark as illegible"
+msgstr "Označit jako nečitelné"
+
+#: src/Form/RecordBatchForm.php:93
+msgid "Mark as not illegible"
+msgstr "Označit jako čitelné"
+
+#: config/module.config.php:29
+msgid "Disable focus mode"
+msgstr "Vypnout režim soustředění"
+
+#: config/module.config.php:31
+msgid "Disable fast entry mode"
+msgstr "Vypnout režim rychlého zadávání"

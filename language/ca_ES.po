@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-01 11:31-0400\n"
+"POT-Creation-Date: 2026-12-21 15:20-0500\n"
 "PO-Revision-Date: 2020-02-03 14:36+0000\n"
 "Last-Translator: Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2025\n"
 "Language-Team: Catalan (Spain) (https://app.transifex.com/omeka/teams/14184/ca_ES/)\n"
@@ -21,12 +21,12 @@ msgstr ""
 "Language: ca_ES\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: src/Api/Representation/DatascribeRecordRepresentation.php:154
+#: src/Api/Representation/DatascribeRecordRepresentation.php:161
 #, php-format
 msgid "Record #%s: %s"
 msgstr "Registre #%s: %s"
 
-#: src/Api/Representation/DatascribeRecordRepresentation.php:159
+#: src/Api/Representation/DatascribeRecordRepresentation.php:166
 #, php-format
 msgid "Record #%s"
 msgstr "Registre #%s"
@@ -153,6 +153,11 @@ msgstr "Recursos"
 #: view/datascribe/admin/item/browse.phtml:11
 msgid "Edit dataset"
 msgstr "Edita el conjunt de dades"
+
+#: view/datascribe/admin/dataset-record/browse.phtml:54
+#: view/datascribe/admin/item/browse.phtml:13
+msgid "More actions"
+msgstr ""
 
 #: view/datascribe/admin/dataset-record/browse.phtml:56
 #: view/datascribe/admin/dataset/form-sidebars.phtml:3
@@ -1661,19 +1666,19 @@ msgstr "Formulari d'importació"
 msgid "You may import fields that were exported from another form."
 msgstr "Pots importar camps que s'hagin exportat des d'un altre formulari."
 
-#: src/Form/DatasetForm.php:267
+#: src/Form/DatasetForm.php:268
 msgid "Field name"
 msgstr "Nom del camp"
 
-#: src/Form/DatasetForm.php:276
+#: src/Form/DatasetForm.php:277
 msgid "Field description"
 msgstr "Descripció del camp"
 
-#: src/Form/DatasetForm.php:285
+#: src/Form/DatasetForm.php:286
 msgid "Field is primary"
 msgstr "El camp és primari"
 
-#: src/Form/DatasetForm.php:294
+#: src/Form/DatasetForm.php:295
 msgid "Field is required"
 msgstr "El camp és obligatori"
 
