@@ -76,23 +76,23 @@ ALTER TABLE datascribe_project ADD CONSTRAINT FK_B449444799049ECE FOREIGN KEY (m
 ALTER TABLE datascribe_field ADD CONSTRAINT FK_6979265FD47C2D1B FOREIGN KEY (dataset_id) REFERENCES datascribe_dataset (id) ON DELETE CASCADE;
 SQL;
         $conn = $services->get('Omeka\Connection');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=0;');
-        $conn->exec($sql);
-        $conn->exec('SET FOREIGN_KEY_CHECKS=1;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=0;');
+        $conn->executeStatement($sql);
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=1;');
     }
 
     public function uninstall(ServiceLocatorInterface $services)
     {
         $conn = $services->get('Omeka\Connection');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=0;');
-        $conn->exec('DROP TABLE IF EXISTS datascribe_user;');
-        $conn->exec('DROP TABLE IF EXISTS datascribe_value;');
-        $conn->exec('DROP TABLE IF EXISTS datascribe_record;');
-        $conn->exec('DROP TABLE IF EXISTS datascribe_item;');
-        $conn->exec('DROP TABLE IF EXISTS datascribe_field;');
-        $conn->exec('DROP TABLE IF EXISTS datascribe_dataset;');
-        $conn->exec('DROP TABLE IF EXISTS datascribe_project;');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=1;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=0;');
+        $conn->executeStatement('DROP TABLE IF EXISTS datascribe_user;');
+        $conn->executeStatement('DROP TABLE IF EXISTS datascribe_value;');
+        $conn->executeStatement('DROP TABLE IF EXISTS datascribe_record;');
+        $conn->executeStatement('DROP TABLE IF EXISTS datascribe_item;');
+        $conn->executeStatement('DROP TABLE IF EXISTS datascribe_field;');
+        $conn->executeStatement('DROP TABLE IF EXISTS datascribe_dataset;');
+        $conn->executeStatement('DROP TABLE IF EXISTS datascribe_project;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=1;');
     }
 
     public function upgrade($oldVersion, $newVersion, ServiceLocatorInterface $services)
@@ -101,38 +101,38 @@ SQL;
         if (Comparator::lessThan($oldVersion, '0.2.0')) {
             // Add the record position column and populate the records with
             // consecutive positive integers per item.
-            $conn->exec('
+            $conn->executeStatement('
             ALTER TABLE datascribe_record
             ADD COLUMN position INT DEFAULT NULL AFTER needs_work');
-            $itemStmt = $conn->query('SELECT id FROM datascribe_item');
+            $itemResult = $conn->executeQuery('SELECT id FROM datascribe_item');
             $recordStmt = $conn->prepare('
             UPDATE datascribe_record
             SET position = (@position := @position + 1)
             WHERE item_id = ?
             ORDER BY id');
-            while ($row = $itemStmt->fetch()) {
-                $conn->exec('SET @position := 0');
+            while ($row = $itemResult->fetchAssociative()) {
+                $conn->executeStatement('SET @position := 0');
                 $recordStmt->bindValue(1, (int) $row['id']);
-                $recordStmt->execute();
+                $recordStmt->executeStatement();
             }
         }
         if (Comparator::lessThan($oldVersion, '1.0.0-beta')) {
             // Add the "revert review status" dataset configuration column.
-            $conn->exec("
+            $conn->executeStatement("
             ALTER TABLE datascribe_dataset
             ADD COLUMN revert_review_status TINYINT(1) DEFAULT '0' NOT NULL AFTER guidelines");
         }
         if (Comparator::lessThan($oldVersion, '1.0.1')) {
             // Add the "export missing illegible" dataset configuration column.
-            $conn->exec("
+            $conn->executeStatement("
             ALTER TABLE datascribe_dataset
             ADD COLUMN export_missing_illegible TINYINT(1) DEFAULT '0' NOT NULL AFTER revert_review_status");
         }
         if (Comparator::lessThan($oldVersion, '1.2.0')) {
             // Change "ON DELETE SET NULL" to "ON DELETE CASCADE", otherwise a
             // deleted Omeka S user can break the Datascribe user admin interface.
-            $conn->exec("ALTER TABLE datascribe_user DROP FOREIGN KEY FK_D99C3265A76ED395");
-            $conn->exec("ALTER TABLE datascribe_user ADD CONSTRAINT FK_D99C3265A76ED395 FOREIGN KEY (user_id) REFERENCES user (id) ON DELETE CASCADE");
+            $conn->executeStatement("ALTER TABLE datascribe_user DROP FOREIGN KEY FK_D99C3265A76ED395");
+            $conn->executeStatement("ALTER TABLE datascribe_user ADD CONSTRAINT FK_D99C3265A76ED395 FOREIGN KEY (user_id) REFERENCES user (id) ON DELETE CASCADE");
         }
     }
 
@@ -666,7 +666,7 @@ SQL;
             SELECT MAX(position) AS max_position
             FROM datascribe_record
             WHERE item_id = ?';
-            $maxPosition = (int) $conn->fetchColumn($sql, [$item->getId()], 0);
+            $maxPosition = (int) $conn->fetchOne($sql, [$item->getId()]);
             if (null === $positionChange) {
                 // A new record has the maximum position by default.
                 $record->setPosition($maxPosition + 1);
@@ -677,7 +677,7 @@ SQL;
 
         // Get the reference position.
         $sql = 'SELECT position FROM datascribe_record WHERE id = ?';
-        $referencePosition = (int) $conn->fetchColumn($sql, [$positionChange['record_id']], 0);
+        $referencePosition = (int) $conn->fetchOne($sql, [$positionChange['record_id']]);
 
         // Set the new position and make adjustments to the positions of the
         // surrounding records to maintain consecutive order.
@@ -687,7 +687,7 @@ SQL;
                 // where the position is greater than the original position to
                 // where the position is less than the reference position, then
                 // set the new position to one less than the reference position.
-                $conn->exec(sprintf('SET @position := %d', $originalPosition - 1));
+                $conn->executeStatement(sprintf('SET @position := %d', $originalPosition - 1));
                 $sql = '
                 UPDATE datascribe_record
                 SET position = (@position := @position + 1)
@@ -695,7 +695,7 @@ SQL;
                 AND position > ?
                 AND position < ?
                 ORDER BY position ASC';
-                $conn->executeUpdate($sql, [$item->getId(), $originalPosition, $referencePosition]);
+                $conn->executeStatement($sql, [$item->getId(), $originalPosition, $referencePosition]);
                 $record->setPosition($referencePosition - 1);
             }
             if ($originalPosition > $referencePosition) {
@@ -704,7 +704,7 @@ SQL;
                 // the reference position to where the position is less than the
                 // original position, then set the new position to the reference
                 // position.
-                $conn->exec(sprintf('SET @position := %d', $referencePosition));
+                $conn->executeStatement(sprintf('SET @position := %d', $referencePosition));
                 $sql = '
                 UPDATE datascribe_record
                 SET position = (@position := @position + 1)
@@ -712,7 +712,7 @@ SQL;
                 AND position >= ?
                 AND position < ?
                 ORDER BY position ASC';
-                $conn->executeUpdate($sql, [$item->getId(), $referencePosition, $originalPosition]);
+                $conn->executeStatement($sql, [$item->getId(), $referencePosition, $originalPosition]);
                 $record->setPosition($referencePosition);
             }
         }
@@ -722,7 +722,7 @@ SQL;
                 // from where the position is greater than the original position
                 // to where the position is less than or equal to the reference
                 // position, then set the new position to the reference position.
-                $conn->exec(sprintf('SET @position := %d', $originalPosition - 1));
+                $conn->executeStatement(sprintf('SET @position := %d', $originalPosition - 1));
                 $sql = '
                 UPDATE datascribe_record
                 SET position = (@position := @position + 1)
@@ -730,7 +730,7 @@ SQL;
                 AND position > ?
                 AND position <= ?
                 ORDER BY position ASC';
-                $conn->executeUpdate($sql, [$item->getId(), $originalPosition, $referencePosition]);
+                $conn->executeStatement($sql, [$item->getId(), $originalPosition, $referencePosition]);
                 $record->setPosition($referencePosition);
             }
             if ($originalPosition > $referencePosition) {
@@ -738,7 +738,7 @@ SQL;
                 // position is greater than the reference position to where the
                 // position is less than the original position, then set the new
                 // position to one more than the reference position.
-                $conn->exec(sprintf('SET @position := %d', $referencePosition + 1));
+                $conn->executeStatement(sprintf('SET @position := %d', $referencePosition + 1));
                 $sql = '
                 UPDATE datascribe_record
                 SET position = (@position := @position + 1)
@@ -746,7 +746,7 @@ SQL;
                 AND position > ?
                 AND position < ?
                 ORDER BY position ASC';
-                $conn->executeUpdate($sql, [$item->getId(), $referencePosition, $originalPosition]);
+                $conn->executeStatement($sql, [$item->getId(), $referencePosition, $originalPosition]);
                 $record->setPosition($referencePosition + 1);
             }
         }
@@ -767,13 +767,13 @@ SQL;
         $conn = $services->get('Omeka\Connection');
         $item = $event->getTarget()->getItem();
 
-        $conn->exec(sprintf('SET @position := %d', 0));
+        $conn->executeStatement(sprintf('SET @position := %d', 0));
         $sql = '
         UPDATE datascribe_record
         SET position = (@position := @position + 1)
         WHERE item_id = ?
         ORDER BY position ASC';
-        $conn->executeUpdate($sql, [$item->getId()]);
+        $conn->executeStatement($sql, [$item->getId()]);
     }
 
     /**

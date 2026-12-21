@@ -4,6 +4,7 @@ namespace Datascribe\Job;
 use Datascribe\Entity\DatascribeDataset;
 use Datascribe\Entity\DatascribeValue;
 use DateTime;
+use Doctrine\DBAL\ParameterType;
 use Omeka\Job\AbstractJob;
 use Omeka\Job\Exception;
 
@@ -48,11 +49,10 @@ class ValidateDataset extends AbstractJob
             AND value.id IS NULL
             LIMIT :limit';
         $stmt = $conn->prepare($sql);
-        $stmt->bindValue('datasetId', $dataset->getId(), \PDO::PARAM_INT);
-        $stmt->bindValue('limit', 100, \PDO::PARAM_INT);
+        $stmt->bindValue('datasetId', $dataset->getId(), ParameterType::INTEGER);
+        $stmt->bindValue('limit', 100, ParameterType::INTEGER);
         do {
-            $stmt->execute();
-            $results = $stmt->fetchAll();
+            $results = $stmt->executeQuery()->fetchAllAssociative();
             foreach ($results as $result) {
                 $field = $em->find('Datascribe\Entity\DatascribeField', $result['field_id']);
                 $record = $em->find('Datascribe\Entity\DatascribeRecord', $result['record_id']);

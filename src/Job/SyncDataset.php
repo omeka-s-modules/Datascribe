@@ -83,9 +83,9 @@ class SyncDataset extends AbstractJob
         $conn = $em->getConnection();
         $stmt = $conn->prepare($query->getSQL());
         $stmt->bindValue(1, $dataset->getId());
-        $stmt->execute();
+        $result = $stmt->executeQuery();
         $results = [];
-        foreach ($stmt as $row) {
+        foreach ($result->iterateAssociative() as $row) {
             $results[$row['id_0']] = $row['id_1'];
         }
         return $results;
@@ -110,9 +110,9 @@ class SyncDataset extends AbstractJob
         $conn = $em->getConnection();
         $stmt = $conn->prepare($query->getSQL());
         $stmt->bindValue(1, $itemSet->getId());
-        $stmt->execute();
+        $result = $stmt->executeQuery();
         $results = [];
-        foreach ($stmt as $row) {
+        foreach ($result->iterateAssociative() as $row) {
             $results[] = $row['id_0'];
         }
         return $results;
