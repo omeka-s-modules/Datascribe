@@ -90,10 +90,10 @@ foreach ($fields as $field) {
             <th class="record-meta"><?php echo $this->translate('Created by'); ?></th>
             <th class="record-meta last"><?php echo $this->translate('Created'); ?></th>
             <?php foreach ($fields as $field): ?>
-            <th scope="col"<?php echo $field->isPrimary() ? ' class="primary-field"' : ''; ?>><?php echo $field->name([
+            <th scope="col"<?php echo $field->isPrimary() ? ' class="primary-field"' : ''; ?>><?php echo $this->escapeHtml($field->name([
                 'length' => 20,
                 'trim_marker' => '...',
-            ]); ?></th>
+            ])); ?></th>
             <?php endforeach; ?>
         </tr>
     </thead>

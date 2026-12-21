@@ -9,10 +9,10 @@
         <tr>
             <th><?php echo $this->translate('Record #'); ?></th>
             <?php foreach ($dataset->fields() as $field): ?>
-            <th scope="col"<?php echo $field->isPrimary() ? ' class="primary-field"' : ''; ?>><?php echo $field->name([
+            <th scope="col"<?php echo $field->isPrimary() ? ' class="primary-field"' : ''; ?>><?php echo $this->escapeHtml($field->name([
                 'length' => 20,
                 'trim_marker' => '...',
-            ]); ?></th>
+            ])); ?></th>
             <?php endforeach; ?>
         </tr>
     </thead>

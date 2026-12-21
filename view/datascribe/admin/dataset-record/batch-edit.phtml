@@ -26,7 +26,7 @@ $form->prepare();
     <p><?php echo sprintf($this->translate('You are editing the following %s records'), count($records)); ?></p>
     <ul class="batch-selected">
         <?php foreach ($records as $record): ?>
-        <li><?php echo $record->displayTitle(); ?></li>
+        <li><?php echo $this->escapeHtml($record->displayTitle()); ?></li>
         <?php endforeach; ?>
     </ul>
 </div>

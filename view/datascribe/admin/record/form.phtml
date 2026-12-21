@@ -68,12 +68,12 @@ if ('add' === $action) {
             ?>
             <fieldset>
                 <?php if ($field->isRequired()): ?>
-                <?php echo sprintf('<legend>%1$s<span class="required" aria-label="%2$s" title="%2$s"></span></legend>', $field->name(), $this->translate('Required')); ?>
+                <?php echo sprintf('<legend>%1$s<span class="required" aria-label="%2$s" title="%2$s"></span></legend>', $this->escapeHtml($field->name()), $this->translate('Required')); ?>
                 <?php else: ?>
-                <?php echo sprintf('<legend>%s</legend>', $field->name()); ?>
+                <?php echo sprintf('<legend>%s</legend>', $this->escapeHtml($field->name())); ?>
                 <?php endif; ?>
                 <?php if ($fieldDescription = $field->description()): ?>
-                <?php echo sprintf('<p class="description">%s</p>', $fieldDescription); ?>
+                <?php echo sprintf('<p class="description">%s</p>', $this->escapeHtml($fieldDescription)); ?>
                 <?php endif; ?>
                 <?php if ('add' === $action): ?>
                 <?php if ($field->dataTypeIsUnknown()): ?>

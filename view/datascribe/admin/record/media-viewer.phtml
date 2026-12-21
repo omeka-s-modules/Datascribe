@@ -22,7 +22,7 @@ $mediaPage = 1;
                 data-media-type="<?php echo $this->escapeHtml($media->mediaType()); ?>"
                 data-media-renderer="<?php echo $this->escapeHtml($media->renderer()); ?>"
                 data-media-data="<?php echo $this->escapeHtml(json_encode($media->mediaData())); ?>">
-                <?php echo sprintf($this->translate('%s. %s'), $mediaPage++, $media->displayTitle()); ?>
+                <?php echo sprintf($this->translate('%s. %s'), $mediaPage++, $this->escapeHtml($media->displayTitle())); ?>
             </option>
             <?php endforeach; ?>
         </select>

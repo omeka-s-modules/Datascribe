@@ -10,7 +10,7 @@ $values = $record->values();
 <dl>
     <?php foreach ($dataset->fields() as $field): ?>
     <?php $value = $values[$field->id()] ?? null; ?>
-    <dt><?php echo $field->name(); ?></dt>
+    <dt><?php echo $this->escapeHtml($field->name()); ?></dt>
     <?php if ($field->dataTypeIsUnknown()): ?>
     <dd><span style="color: #ffcccc;"><?php echo $this->translate('unknown'); ?></span></dd>
     <?php elseif ($field->isRequired() && (null === $value)): ?>

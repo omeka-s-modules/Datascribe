@@ -145,6 +145,13 @@ class DatascribeRecordRepresentation extends AbstractEntityRepresentation
         return (bool) $this->getAdapter()->getInvalidValueCount($this->resource);
     }
 
+    /**
+     * Get this record's title.
+     *
+     * The title is not escaped for HTML. Escape it where it is printed.
+     *
+     * @return string
+     */
     public function displayTitle()
     {
         $translator = $this->getTranslator();
@@ -153,7 +160,7 @@ class DatascribeRecordRepresentation extends AbstractEntityRepresentation
             $displayTitle = sprintf(
                 $translator->translate('Record #%s: %s'),
                 $this->id(),
-                $primaryValue->displayText(['length' => 25, 'if_invalid_return' => null, 'if_empty_return' => null])
+                $primaryValue->displayText(['length' => 25, 'if_invalid_return' => null, 'if_empty_return' => null, 'escape' => false])
             );
         } else {
             $displayTitle = sprintf($translator->translate('Record #%s'), $this->id());

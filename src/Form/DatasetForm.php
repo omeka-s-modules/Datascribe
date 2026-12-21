@@ -232,6 +232,7 @@ class DatasetForm extends Form
     {
         $dataset = $this->getOption('dataset');
         $translate = $this->viewHelperManager->get('translate');
+        $escape = $this->viewHelperManager->get('escapeHtml');
 
         $fieldsFieldset = new Fieldset('o-module-datascribe:field');
         $fieldsFieldset->setAttribute('class', 'dataset-fields');
@@ -243,7 +244,7 @@ class DatasetForm extends Form
             $fieldsFieldset->add($fieldFieldset);
             $fieldFieldset->setLabel(sprintf(
                 '<span class="field-name">%s</span><span class="data-type-label">%s</span>',
-                $field->name(),
+                $escape($field->name()),
                 $translate($dataType->getLabel())
             ));
             $fieldFieldset->setLabelOptions(['disable_html_escape' => true]);

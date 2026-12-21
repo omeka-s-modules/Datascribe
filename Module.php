@@ -3,7 +3,9 @@ namespace Datascribe;
 
 use Composer\Semver\Comparator;
 use Datascribe\Api\Adapter\DatascribeDatasetAdapter;
+use Datascribe\Api\Adapter\DatascribeItemAdapter;
 use Datascribe\Api\Adapter\DatascribeProjectAdapter;
+use Datascribe\Api\Adapter\DatascribeRecordAdapter;
 use Datascribe\Entity\DatascribeUser;
 use Datascribe\PermissionsAssertion\IsDatascribeUserAssertion;
 use Datascribe\PermissionsAssertion\ReviewerCanAssertion;
@@ -157,6 +159,26 @@ SQL;
             [$this, 'filterForVisibility']
         );
         $sharedEventManager->attach(
+            'Datascribe\Api\Adapter\DatascribeItemAdapter',
+            'api.search.query',
+            [$this, 'filterItemsAndRecordsForVisibility']
+        );
+        $sharedEventManager->attach(
+            'Datascribe\Api\Adapter\DatascribeItemAdapter',
+            'api.find.query',
+            [$this, 'filterItemsAndRecordsForVisibility']
+        );
+        $sharedEventManager->attach(
+            'Datascribe\Api\Adapter\DatascribeRecordAdapter',
+            'api.search.query',
+            [$this, 'filterItemsAndRecordsForVisibility']
+        );
+        $sharedEventManager->attach(
+            'Datascribe\Api\Adapter\DatascribeRecordAdapter',
+            'api.find.query',
+            [$this, 'filterItemsAndRecordsForVisibility']
+        );
+        $sharedEventManager->attach(
             'Datascribe\Entity\DatascribeRecord',
             'entity.persist.pre',
             [$this, 'assertCreateRecordPrivilege']
@@ -203,36 +225,47 @@ SQL;
     {
         $acl = $this->getServiceLocator()->get('Omeka\Acl');
 
+        // Every signed-in role. A visitor who is not signed in gets no access
+        // to this module's pages or API resources.
+        $roles = [
+            Acl::ROLE_GLOBAL_ADMIN,
+            Acl::ROLE_SITE_ADMIN,
+            Acl::ROLE_EDITOR,
+            Acl::ROLE_REVIEWER,
+            Acl::ROLE_AUTHOR,
+            Acl::ROLE_RESEARCHER,
+        ];
+
         // Set controller/action privileges.
         $acl->allow(
-            null,
+            $roles,
             'Datascribe\Controller\Admin\Index',
             ['index']
         );
         $acl->allow(
-            null,
+            $roles,
             'Datascribe\Controller\Admin\Project',
             ['browse', 'show-details', 'show']
         );
         $acl->allow(
-            null,
+            $roles,
             'Datascribe\Controller\Admin\Dataset',
             ['browse', 'show-details', 'show']
         );
         $acl->allow(
-            null,
+            $roles,
             'Datascribe\Controller\Admin\Item',
             ['browse', 'show-details', 'search', 'show', 'batch-edit', 'batch-edit-all']
         );
         $acl->allow(
-            null,
+            $roles,
             'Datascribe\Controller\Admin\Record',
             ['browse', 'show-details', 'search', 'show', 'batch-edit', 'batch-edit-all', 'add', 'edit', 'delete']
         );
 
         // Set API adapter privileges.
         $acl->allow(
-            null,
+            $roles,
             'Datascribe\Api\Adapter\DatascribeProjectAdapter',
             [
                 'search',
@@ -241,7 +274,7 @@ SQL;
             ]
         );
         $acl->allow(
-            null,
+            $roles,
             'Datascribe\Api\Adapter\DatascribeDatasetAdapter',
             [
                 'search',
@@ -252,7 +285,7 @@ SQL;
             ]
         );
         $acl->allow(
-            null,
+            $roles,
             'Datascribe\Api\Adapter\DatascribeItemAdapter',
             [
                 'search',
@@ -283,7 +316,7 @@ SQL;
             ]
         );
         $acl->allow(
-            null,
+            $roles,
             'Datascribe\Api\Adapter\DatascribeRecordAdapter',
             [
                 'search',
@@ -478,6 +511,78 @@ SQL;
             );
         }
         $qb->andWhere($expression);
+    }
+
+    /**
+     * Filter for visibility (items and records).
+     *
+     * Users can view an item or record when they can view its dataset: the
+     * dataset is public, or they belong to the dataset's project. Admin users
+     * can view all of them. This is the rule that self::filterForVisibility()
+     * applies to datasets.
+     *
+     * The rule is added as a subquery, not as joins, so that it cannot change
+     * the number of rows that the item and record browse queries return.
+     *
+     * @param Event $event
+     */
+    public function filterItemsAndRecordsForVisibility(Event $event)
+    {
+        $qb = $event->getParam('queryBuilder');
+        $adapter = $event->getTarget();
+
+        $auth = $this->getServiceLocator()->get('Omeka\AuthenticationService');
+        $acl = $this->getServiceLocator()->get('Omeka\Acl');
+        $entityManager = $this->getServiceLocator()->get('Omeka\EntityManager');
+
+        $identity = null;
+        if ($auth->hasIdentity()) {
+            $identity = $auth->getIdentity();
+            if ($acl->isAdminRole($identity->getRole())) {
+                // Admin users can view all items and records.
+                return;
+            }
+        }
+
+        // Find the dataset of the item or record.
+        $datasetAlias = $adapter->createAlias();
+        $datasetQb = $entityManager->createQueryBuilder();
+        if ($adapter instanceof DatascribeItemAdapter) {
+            $datasetQb->select("$datasetAlias.id")
+                ->from('Datascribe\Entity\DatascribeDataset', $datasetAlias)
+                ->where("$datasetAlias = omeka_root.dataset");
+        } elseif ($adapter instanceof DatascribeRecordAdapter) {
+            $itemAlias = $adapter->createAlias();
+            $datasetQb->select("$datasetAlias.id")
+                ->from('Datascribe\Entity\DatascribeItem', $itemAlias)
+                ->join("$itemAlias.dataset", $datasetAlias)
+                ->where("$itemAlias = omeka_root.item");
+        } else {
+            // Not a filterable adapter.
+            return;
+        }
+
+        // Users can view the items and records of datasets that are public.
+        $expression = $qb->expr()->eq("$datasetAlias.isPublic", true);
+        if ($identity) {
+            // Users can view the items and records of projects that they
+            // belong to.
+            $userAlias = $adapter->createAlias();
+            $userQb = $entityManager->createQueryBuilder();
+            $userQb->select("$userAlias.id")
+                ->from('Datascribe\Entity\DatascribeUser', $userAlias)
+                ->where("$userAlias.project = $datasetAlias.project")
+                ->andWhere($qb->expr()->eq(
+                    "$userAlias.user",
+                    $adapter->createNamedParameter($qb, $identity)
+                ));
+            $expression = $qb->expr()->orX(
+                $expression,
+                $qb->expr()->exists($userQb->getDQL())
+            );
+        }
+        $datasetQb->andWhere($expression);
+        $qb->andWhere($qb->expr()->exists($datasetQb->getDQL()));
     }
 
     /**

@@ -87,6 +87,10 @@ class DatascribeValueRepresentation extends AbstractRepresentation
      * - if_invalid_return: return this if the text is invalid (default is false)
      * - if_null_return: return this if the text is null (default is null)
      * - if_empty_return: return this if the text is empty (default is an empty string)
+     * - escape: escape the text for HTML (default is true)
+     *
+     * Only the value's own text is escaped. An "if_..._return" option is
+     * returned as it was passed, so it may be HTML.
      *
      * @param array $options
      * @return mixed
@@ -100,6 +104,7 @@ class DatascribeValueRepresentation extends AbstractRepresentation
         $options['if_invalid_return'] ??= false;
         $options['if_null_return'] ??= null;
         $options['if_empty_return'] ??= '';
+        $options['escape'] ??= true;
 
         if ($this->field()->dataTypeIsUnknown()) {
             return $options['if_unknown_return'];
@@ -120,6 +125,10 @@ class DatascribeValueRepresentation extends AbstractRepresentation
         }
         if ($options['trim_marker'] && $textLength > mb_strlen($text)) {
             $text .= $options['trim_marker'];
+        }
+        if ($options['escape']) {
+            $escape = $this->getViewHelper('escapeHtml');
+            $text = $escape($text);
         }
         return $text;
     }
