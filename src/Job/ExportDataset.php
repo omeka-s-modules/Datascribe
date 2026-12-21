@@ -62,7 +62,9 @@ class ExportDataset extends AbstractJob
                 $headerRow[] = 'is_illegible';
             }
         }
-        fputcsv($fp, $headerRow);
+        // The delimiter, enclosure, and escape arguments are PHP's defaults,
+        // given because PHP 8.4 deprecates leaving out the escape argument.
+        fputcsv($fp, $headerRow, ',', '"', '\\');
 
         // Add a row for every record of approved items.
         $maxResults = 100;
@@ -113,7 +115,7 @@ class ExportDataset extends AbstractJob
             }
             // Add the rows to the CSV file.
             foreach ($table as $row) {
-                fputcsv($fp, $row);
+                fputcsv($fp, $row, ',', '"', '\\');
             }
             $offset = $offset + $maxResults;
         } while ($result);
